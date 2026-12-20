@@ -1,0 +1,1925 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Мить — AI-assisted UX/UI кейс | Василина Кузьєва</title>
+    <meta
+      name="description"
+      content="UX/UI кейс Василини Кузьєвої: концепція бренду та демонстраційний інтернет-магазин крафтових цукерок «Мить», реалізований із використанням ШІ. UX, UI Kit, каталог, кошик і адаптивні інтерфейси."
+    />
+    <meta name="author" content="Василина Кузьєва" />
+    <meta name="robots" content="index, follow" />
+    <link
+      rel="canonical"
+      href="https://vasylyna-kuzieva.netlify.app/mity.html"
+    />
+    <meta property="og:type" content="article" />
+    <meta property="og:locale" content="uk_UA" />
+    <meta
+      property="og:site_name"
+      content="Василина Кузьєва — UI/UX Portfolio"
+    />
+    <meta
+      property="og:url"
+      content="https://vasylyna-kuzieva.netlify.app/mity.html"
+    />
+    <meta
+      property="og:title"
+      content="Мить — AI-assisted UX/UI кейс | Василина Кузьєва"
+    />
+    <meta
+      property="og:description"
+      content="UX/UI кейс Василини Кузьєвої: концепція бренду та демонстраційний інтернет-магазин крафтових цукерок «Мить», реалізований із використанням ШІ. UX, UI Kit, каталог, кошик і адаптивні інтерфейси."
+    />
+    <meta
+      property="og:image"
+      content="https://vasylyna-kuzieva.netlify.app/assets/mity/og-cover.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Подарунковий набір крафтових цукерок «Мить»"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Мить — AI-assisted UX/UI кейс | Василина Кузьєва"
+    />
+    <meta
+      name="twitter:description"
+      content="UX/UI кейс Василини Кузьєвої: концепція бренду та демонстраційний інтернет-магазин крафтових цукерок «Мить», реалізований із використанням ШІ. UX, UI Kit, каталог, кошик і адаптивні інтерфейси."
+    />
+    <meta
+      name="twitter:image"
+      content="https://vasylyna-kuzieva.netlify.app/assets/mity/og-cover.jpg"
+    />
+    <meta
+      name="twitter:image:alt"
+      content="Подарунковий набір крафтових цукерок «Мить»"
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "CreativeWork",
+        "@id": "https://vasylyna-kuzieva.netlify.app/mity.html#case-study",
+        "name": "Мить — UX/UI Case Study",
+        "description": "UX/UI кейс Василини Кузьєвої: концепція бренду та демонстраційний інтернет-магазин крафтових цукерок «Мить», реалізований із використанням ШІ. UX, UI Kit, каталог, кошик і адаптивні інтерфейси.",
+        "url": "https://vasylyna-kuzieva.netlify.app/mity.html",
+        "inLanguage": "uk",
+        "genre": "AI-assisted UX/UI Design Case Study",
+        "image": "https://vasylyna-kuzieva.netlify.app/assets/mity/og-cover.jpg",
+        "author": {
+          "@type": "Person",
+          "name": "Василина Кузьєва",
+          "url": "https://vasylyna-kuzieva.netlify.app/",
+          "jobTitle": "Junior UI/UX Designer"
+        },
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "Василина Кузьєва — UI/UX Portfolio",
+          "url": "https://vasylyna-kuzieva.netlify.app/"
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "E-commerce"
+          },
+          {
+            "@type": "Thing",
+            "name": "UI/UX Design"
+          },
+          {
+            "@type": "Thing",
+            "name": "AI-assisted Design"
+          },
+          {
+            "@type": "Thing",
+            "name": "Responsive Design"
+          }
+        ]
+      }
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="assets/mity/mity.css" />
+    <script src="assets/mity/demo-source.js" defer></script>
+    <script src="assets/mity/mity.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="wrap">
+        <a href="#top" aria-label="На початок кейсу"
+          ><img
+            data-asset="images/logo_sm_100.svg"
+            alt="Мить"
+            src="assets/mity/images/logo_sm_100.svg"
+            width="100"
+            height="74"
+            loading="eager"
+            decoding="async"
+        /></a>
+        <nav aria-label="Розділи кейсу">
+          <a href="#context">Проєкт</a><a href="#ux">UX</a
+          ><a href="#design">Дизайн-система</a
+          ><a href="#experience">Інтерфейси</a>
+        </nav>
+        <div class="case-header-actions">
+          <button id="capture" class="utility" type="button">
+            Режим презентації</button
+          ><a class="utility home-link" href="index.html">На головну</a>
+        </div>
+      </div>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <img
+          data-asset="images/hero.png"
+          alt="Подарункове асорті шоколаду та атласні стрічки"
+          src="assets/mity/images/hero.webp"
+          width="1672"
+          height="941"
+          loading="eager"
+          decoding="async"
+          fetchpriority="high"
+        />
+        <div class="wrap">
+          <div class="eyebrow">UI/UX · E-commerce · Brand experience</div>
+          <img
+            class="hero-logo"
+            data-asset="images/logo_big_220_main.svg"
+            alt="Мить — крафтові цукерки"
+            src="assets/mity/images/logo_big_220_main.svg"
+            width="220"
+            height="162"
+            loading="eager"
+            decoding="async"
+          />
+          <h1>Увага не потребує приводу.</h1>
+          <p>Від емоції до усвідомленого вибору подарунка.</p>
+          <div class="hero-meta">
+            <span>Василина Кузьєва</span><span>UI/UX Designer</span
+            ><span>2026 · Навчальний проєкт</span>
+          </div>
+        </div>
+      </section>
+      <section class="section dark compact">
+        <div class="wrap">
+          <div class="cover-demo">
+            <div class="frame-shell">
+              <div class="browser-top">
+                <i></i><i></i><i></i><span>Мить — головна</span>
+              </div>
+              <div
+                class="frame-stage"
+                data-page="index.html"
+                data-width="1320"
+                data-height="740"
+                data-static="true"
+              >
+                <div class="frame-placeholder">
+                  <img
+                    data-asset="images/hero.png"
+                    alt=""
+                    src="assets/mity/images/hero.webp"
+                    width="1672"
+                    height="941"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="frame-shell phone">
+              <div class="browser-top"><i></i></div>
+              <div
+                class="frame-stage"
+                data-page="index.html"
+                data-width="390"
+                data-height="844"
+                data-static="true"
+              >
+                <div class="frame-placeholder">
+                  <img
+                    data-asset="images/product/01_main.webp"
+                    alt=""
+                    src="assets/mity/images/product/01_main.webp"
+                    width="1254"
+                    height="1254"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="caption">
+            Десктопний та мобільний інтерфейси вебсайту v10 · оригінальна
+            верстка
+          </p>
+        </div>
+      </section>
+      <section class="section" id="context">
+        <div class="wrap">
+          <div class="split center">
+            <div>
+              <div class="eyebrow">01 — Контекст</div>
+              <h2>Маленький жест. Велике значення.</h2>
+              <p class="lede">
+                «Мить» — демонстраційний інтернет-магазин крафтових шоколадних
+                цукерок ручної роботи.
+              </p>
+              <p class="space">
+                Завдання — перетворити вибір солодкого подарунка на зрозумілий,
+                емоційно приємний процес. Не лише показати асортимент, а й
+                допомогти знайти доречний набір, порівняти смаки та впевнено
+                завершити демонстраційне замовлення.
+              </p>
+            </div>
+            <div class="imagebox tall">
+              <img
+                data-asset="images/product/03_lifestyle.webp"
+                alt="Коробка «Мить» поруч із чашкою кави"
+                src="assets/mity/images/product/03_lifestyle.webp"
+                width="1254"
+                height="1254"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+          <dl class="quickfacts space">
+            <div>
+              <dt>Роль</dt>
+              <dd>UI/UX Designer</dd>
+            </div>
+            <div>
+              <dt>Продукт</dt>
+              <dd>Багатосторінковий e-commerce</dd>
+            </div>
+            <div>
+              <dt>Ринок</dt>
+              <dd>Україна · українська мова</dd>
+            </div>
+            <div>
+              <dt>Реалізація</dt>
+              <dd>HTML · CSS · Vanilla JS</dd>
+            </div>
+          </dl>
+          <div class="split center space">
+            <div class="numbers">
+              <div><b>20</b><span>товарних позицій</span></div>
+              <div><b>12</b><span>подарункових наборів</span></div>
+              <div><b>5</b><span>HTML-сторінок v10</span></div>
+            </div>
+            <p class="small muted">
+              12 наборів, 4 поштучні цукерки, 4 доповнення. Навчальний сайт
+              демонструє сценарії вибору й оформлення, але не приймає реальних
+              оплат та не надсилає замовлення.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="section light compact">
+        <div class="wrap">
+          <div class="eyebrow">02 — Процес проєктування</div>
+          <div class="feature-title">
+            <h2>Від ідеї до інтерфейсу</h2>
+            <p>
+              Проєкт розвивався ітераціями: спочатку основа бренду, потім
+              архітектура, UI та функціональні сценарії.
+            </p>
+          </div>
+          <div class="process space">
+            <div>
+              <div class="count">01</div>
+              <b>Контекст і ЦА</b>
+              <p>Мотивація дарування, Big Idea, УТП, вимоги.</p>
+            </div>
+            <div>
+              <div class="count">02</div>
+              <b>UX-структура</b>
+              <p>Карта сайту, сценарії та пріоритетні CTA.</p>
+            </div>
+            <div>
+              <div class="count">03</div>
+              <b>Візуальна система</b>
+              <p>Логотип, колір, фото, типографіка та компоненти.</p>
+            </div>
+            <div>
+              <div class="count">04</div>
+              <b>Інтерфейси</b>
+              <p>Головна, каталог, PDP, кошик, підтвердження.</p>
+            </div>
+            <div>
+              <div class="count">05</div>
+              <b>Ітерації</b>
+              <p>Фільтри, стан каталогу, галерея, демозамовлення, адаптація.</p>
+            </div>
+          </div>
+          <p class="caption">
+            Етапи відображають матеріали проєкту. Це не звіт про проведене
+            інтерв’ю або виміряну конверсію.
+          </p>
+        </div>
+      </section>
+      <section class="section" id="ux">
+        <div class="wrap">
+          <div class="eyebrow">03 — Цільова аудиторія</div>
+          <div class="feature-title">
+            <h2>Кого хочеться потішити?</h2>
+            <p>
+              Сегментація за ситуацією та мотивацією покупки, а не за вигаданими
+              демографічними портретами.
+            </p>
+          </div>
+          <div class="audience space">
+            <article class="persona primary">
+              <div class="visual">
+                <img
+                  data-asset="images/moment_meeting.png"
+                  alt="Затишна зустріч із шоколадними цукерками"
+                  src="assets/mity/images/moment_meeting.webp"
+                  width="900"
+                  height="675"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="body">
+                <span class="priority">Основний сегмент</span>
+                <h3>Покупці подарунків</h3>
+                <p>
+                  Висловити увагу, вдячність або турботу, навіть без особливого
+                  приводу.
+                </p>
+                <dl>
+                  <dt>Потреба</dt>
+                  <dd>Естетичний, готовий до дарування набір.</dd>
+                  <dt>Бар’єр (гіпотеза)</dt>
+                  <dd>Невпевненість у смаку, бюджеті, розмірі.</dd>
+                  <dt>Відповідь інтерфейсу</dt>
+                  <dd>Сомельє, фільтри, фото пакування.</dd>
+                </dl>
+              </div>
+            </article>
+            <article class="persona">
+              <div class="visual">
+                <img
+                  data-asset="images/extra1.png"
+                  alt="Чашка чаю в теплій атмосфері"
+                  src="assets/mity/images/extra1.webp"
+                  width="900"
+                  height="900"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="body">
+                <span class="priority">Другорядний сегмент</span>
+                <h3>Покупці для себе</h3>
+                <p>Створити маленьку приємну мить у повсякденні.</p>
+                <dl>
+                  <dt>Потреба</dt>
+                  <dd>Доступний формат і знайомий смак.</dd>
+                  <dt>Бар’єр (гіпотеза)</dt>
+                  <dd>Складно оцінити продукт за зображенням.</dd>
+                  <dt>Відповідь</dt>
+                  <dd>Поштучні цукерки, ціни, порівняння смаків.</dd>
+                </dl>
+              </div>
+            </article>
+            <article class="persona">
+              <div class="visual">
+                <img
+                  data-asset="images/Macro_shot.png"
+                  alt="Різні текстури шоколадних цукерок"
+                  src="assets/mity/images/Macro_shot.webp"
+                  width="900"
+                  height="675"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div class="body">
+                <span class="priority">Додатковий сегмент</span>
+                <h3>Поціновувачі шоколаду</h3>
+                <p>Відкрити нові поєднання смаків та текстур.</p>
+                <dl>
+                  <dt>Потреба</dt>
+                  <dd>Предметна інформація для порівняння.</dd>
+                  <dt>Бар’єр (гіпотеза)</dt>
+                  <dd>Усі варіанти здаються однаково привабливими.</dd>
+                  <dt>Відповідь</dt>
+                  <dd>Макрофото, характеристики, смаковий дашборд.</dd>
+                </dl>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section light compact">
+        <div class="wrap">
+          <div class="eyebrow">04 — Проблема та рішення</div>
+          <div class="feature-title">
+            <h2>Зменшити невизначеність</h2>
+            <p>
+              Кожна ключова функція відповідає конкретній продуктовій потребі.
+              Нижче — проєктні гіпотези, а не результати юзабіліті-тесту.
+            </p>
+          </div>
+          <div class="matrix space">
+            <div>
+              <h4>Не знаю, який подарунок обрати</h4>
+              <span class="arrow">→</span>
+              <p>
+                <strong>Сомельє</strong> — чотири прості запитання та
+                рекомендація.
+              </p>
+            </div>
+            <div>
+              <h4>Не можу уявити смак</h4>
+              <span class="arrow">→</span>
+              <p>
+                <strong>Порівняння</strong> — спільні параметри, шкали та
+                макрофото.
+              </p>
+            </div>
+            <div>
+              <h4>Хочу повернутися пізніше</h4>
+              <span class="arrow">→</span>
+              <p>
+                <strong>Обране</strong> — локальне збереження і повторний
+                доступ.
+              </p>
+            </div>
+            <div>
+              <h4>Боюся помилки при замовленні</h4>
+              <span class="arrow">→</span>
+              <p>
+                <strong>Кошик</strong> — склад, кількість, суми, доставка,
+                підтвердження.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section dark" id="architecture">
+        <div class="wrap">
+          <div class="eyebrow">05 — Інформаційна архітектура</div>
+          <div class="feature-title">
+            <h2>Шлях без зайвих кроків</h2>
+            <p>
+              Фактична структура v10: п’ять окремих HTML-сторінок. Про бренд та
+              доставка — секції головної; обране — спільна висувна панель.
+            </p>
+          </div>
+          <div class="sitemap space">
+            <div class="site-node main">
+              <strong>Головна</strong
+              ><small>index.html · бренд, сомельє, FAQ</small>
+            </div>
+            <div class="vline"></div>
+            <div class="branch"></div>
+            <div class="site-row">
+              <div class="site-node">
+                <strong>Каталог</strong><small>catalog.html · 20 товарів</small>
+              </div>
+              <div class="site-node">
+                <strong>Товар</strong><small>product.html?id=…</small>
+              </div>
+              <div class="site-node">
+                <strong>Кошик</strong><small>cart.html · оформлення</small>
+              </div>
+              <div class="site-node">
+                <strong>Підтвердження</strong
+                ><small>success.html · підсумок</small>
+              </div>
+            </div>
+            <div class="overlay-node">
+              Спільна навігація · лічильники · обране · збереження стану
+            </div>
+          </div>
+          <div class="rule space"></div>
+          <div class="eyebrow">06 — User Flow</div>
+          <h2>Чотири моделі вибору</h2>
+          <div class="flow-grid space">
+            <article class="flow">
+              <h3>Цілеспрямований вибір</h3>
+              <p>Покупець уже знає бажаний формат.</p>
+              <div class="flow-steps">
+                <div class="node">Головна / каталог</div>
+                <div class="arr">↓</div>
+                <div class="node">Пошук · категорія · кількість</div>
+                <div class="arr">↓</div>
+                <div class="node decision">Є відповідні товари?</div>
+                <div class="branch-opts">
+                  <div><b>Ні</b>Empty state → скинути фільтри ↺</div>
+                  <div><b>Так</b>Відкрити товар ↓</div>
+                </div>
+                <div class="node">PDP: варіант і кількість</div>
+                <div class="arr">↓</div>
+                <div class="node end">Додати до кошика</div>
+              </div>
+            </article>
+            <article class="flow">
+              <h3>Допомога у виборі</h3>
+              <p>Покупець не визначився з подарунком.</p>
+              <div class="flow-steps">
+                <div class="node">Головна</div>
+                <div class="arr">↓</div>
+                <div class="node">Шоколадний сомельє</div>
+                <div class="arr">↓</div>
+                <div class="node">Кому · емоція · смак · бюджет</div>
+                <div class="arr">↓</div>
+                <div class="node decision">Рекомендація підходить?</div>
+                <div class="branch-opts">
+                  <div><b>Ні</b>Назад / змінити відповіді ↺</div>
+                  <div><b>Так</b>Сторінка набору ↓</div>
+                </div>
+                <div class="node end">Додати до кошика</div>
+              </div>
+            </article>
+            <article class="flow">
+              <h3>Відкладене рішення</h3>
+              <p>Можна зберегти кілька варіантів і повернутися.</p>
+              <div class="flow-steps">
+                <div class="node">Каталог / PDP</div>
+                <div class="arr">↓</div>
+                <div class="node">Додати до обраного</div>
+                <div class="arr">↓</div>
+                <div class="node">Повернутися: панель обраного</div>
+                <div class="arr">↓</div>
+                <div class="node">Відкрити збережений товар</div>
+                <div class="arr">↓</div>
+                <div class="node end">До кошика / продовжити вибір</div>
+              </div>
+            </article>
+            <article class="flow">
+              <h3>Завершення демозамовлення</h3>
+              <p>Від контролю суми до підтвердження.</p>
+              <div class="flow-steps">
+                <div class="node">Наповнений кошик</div>
+                <div class="arr">↓</div>
+                <div class="node">Кількість · подарунок · доповнення</div>
+                <div class="arr">↓</div>
+                <div class="node">Доставка · спосіб оплати (демо)</div>
+                <div class="arr">↓</div>
+                <div class="node decision">Тестові поля валідні?</div>
+                <div class="branch-opts">
+                  <div><b>Ні</b>Пояснення → виправити ↺</div>
+                  <div><b>Так</b>Локальне збереження ↓</div>
+                </div>
+                <div class="node end">Підтвердження · кошик очищено</div>
+              </div>
+            </article>
+            <article class="flow flow-wide">
+              <h3>Альтернативний шлях · швидке замовлення</h3>
+              <p>
+                У v10 іконки Viber і Telegram демонструють майбутній канал
+                комунікації; зараз відображається повідомлення, нічого не
+                надсилається.
+              </p>
+              <div class="flow-steps">
+                <div class="node">Картка / PDP</div>
+                <div class="arr">↓</div>
+                <div class="node">Іконка месенджера</div>
+                <div class="arr">↓</div>
+                <div class="node end">Демо-повідомлення</div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="design">
+        <div class="wrap">
+          <div class="eyebrow">07 — Бренд і візуальна метафора</div>
+          <div class="split center">
+            <div>
+              <h2>Знак турботи</h2>
+              <p class="lede">Різні смаки. Один жест турботи.</p>
+              <p class="space">
+                Літера «М» у логотипі нагадує шовкову стрічку. Її ритм
+                продовжують атласні банти, м’які світлові акценти, золотисті
+                деталі та предметні фотографії.
+              </p>
+            </div>
+            <div class="logo-panel">
+              <div>
+                <img
+                  data-asset="images/logo_big_220.svg"
+                  alt="Шоколадний логотип на світлому фоні"
+                  src="assets/mity/images/logo_big_220.svg"
+                  width="220"
+                  height="162"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div>
+                <img
+                  data-asset="images/logo_big_220_main.svg"
+                  alt="Золотий логотип на темному фоні"
+                  src="assets/mity/images/logo_big_220_main.svg"
+                  width="220"
+                  height="162"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="brand-strip space">
+            <figure class="imagebox">
+              <img
+                data-asset="images/Hero_01.png"
+                alt="Подарункова коробка на темному тлі"
+                src="assets/mity/images/Hero_01.webp"
+                width="1700"
+                height="956"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <figure class="imagebox">
+              <img
+                data-asset="images/product/01_main.webp"
+                alt="Каталожне фото асорті"
+                src="assets/mity/images/product/01_main.webp"
+                width="1254"
+                height="1254"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+            <figure class="imagebox">
+              <img
+                data-asset="images/product/02_close-up.webp"
+                alt="Збільшена текстура цукерок"
+                src="assets/mity/images/product/02_close-up.webp"
+                width="1254"
+                height="1254"
+                loading="lazy"
+                decoding="async"
+              />
+            </figure>
+          </div>
+          <p class="caption">
+            Оригінальні SVG-логотипи та фотоматеріали з архіву сайту. Візуальні
+            активи не перемальовано.
+          </p>
+        </div>
+      </section>
+      <section class="section light compact">
+        <div class="wrap">
+          <div class="eyebrow">08 — Типографіка</div>
+          <div class="feature-title">
+            <h2>Елегантність і ясність</h2>
+            <p>
+              У фактичній CSS-системі v10 застосовано системні шрифтові стеки:
+              без завантаження зовнішніх гарнітур.
+            </p>
+          </div>
+          <div class="type-samples space">
+            <div class="serif">
+              <div class="small muted">DISPLAY · HEADINGS</div>
+              <div class="aa">Аа Мм</div>
+              <h3>Georgia / Times New Roman</h3>
+              <p>
+                Антиква додає editorial-виразності, підкреслює преміальний
+                характер та створює контраст із функціональним текстом.
+              </p>
+              <p>
+                А Б В Г Ґ Д Е Є Ж З И І Ї Й<br />а б в г ґ д е є ж з и і ї й<br />0123456789
+              </p>
+            </div>
+            <div class="sans">
+              <div class="small muted">BODY · UI</div>
+              <div class="aa">Аа Мм</div>
+              <h3>Segoe UI / Arial / sans-serif</h3>
+              <p>
+                Нейтральна, зручна для сканування гарнітура: ціни, фільтри,
+                поля, навігація та деталізація. Системні fallback-шрифти
+                підтримують автономність.
+              </p>
+              <p>
+                А Б В Г Ґ Д Е Є Ж З И І Ї Й<br />а б в г ґ д е є ж з и і ї й<br />0123456789
+              </p>
+            </div>
+          </div>
+          <div class="hierarchy">
+            <div>
+              <span class="role">H1 · 44–76 px</span
+              ><span class="h1sample">Увага не потребує приводу</span>
+            </div>
+            <div>
+              <span class="role">H2 · 32–50 px</span
+              ><span class="h2sample">Знайдіть свою мить</span>
+            </div>
+            <div>
+              <span class="role">H3 · 26 px базово</span
+              ><span class="h3sample">Велике асорті «Мить»</span>
+            </div>
+            <div>
+              <span class="role">Body · 18 px</span
+              ><span>Оберіть подарунок, який промовляє без слів.</span>
+            </div>
+            <div>
+              <span class="role">CTA · 16 px / 600</span
+              ><span style="font-size: 16px; font-weight: 600"
+                >Обрати подарунок</span
+              >
+            </div>
+          </div>
+          <p class="caption">
+            Розміри — базові значення та clamp() із style.css; спеціальні
+            компоненти й мобільні брейкпоїнти уточнюють їх. Відображення
+            системних шрифтів залежить від пристрою.
+          </p>
+        </div>
+      </section>
+      <section class="section">
+        <div class="wrap">
+          <div class="eyebrow">09 — Chocolate Color Palette</div>
+          <div class="feature-title">
+            <h2>Палітра, яку хочеться скуштувати</h2>
+            <p>
+              Від кремового фону до глибокого шоколаду: кольори передають
+              атмосферу ручної роботи, а золото акцентує дію.
+            </p>
+          </div>
+          <div class="palette-box space">
+            <div class="palette">
+              <div class="swatch">
+                <div class="candy dome" style="--c: #f3efe3"></div>
+                <b>Cream</b><code>#F3EFE3</code><small>Основний фон</small>
+              </div>
+              <div class="swatch">
+                <div class="candy round" style="--c: #29160f"></div>
+                <b>Dark Chocolate</b><code>#29160F</code
+                ><small>Темні секції</small>
+              </div>
+              <div class="swatch">
+                <div class="candy" style="--c: #3e241b"></div>
+                <b>Chocolate Ink</b><code>#3E241B</code
+                ><small>Текст · основна кнопка</small>
+              </div>
+              <div class="swatch">
+                <div class="candy ridges" style="--c: #79503b"></div>
+                <b>Warm Bronze</b><code>#79503B</code
+                ><small>Допоміжний текст, hover</small>
+              </div>
+              <div class="swatch">
+                <div class="candy round" style="--c: #d5b97c"></div>
+                <b>Metallic Gold</b><code>#D5B97C</code
+                ><small>Акцент · активні стани</small>
+              </div>
+              <div class="swatch">
+                <div class="candy dome" style="--c: #e5cea1"></div>
+                <b>Champagne</b><code>#E5CEA1</code
+                ><small>Світло-золоті деталі</small>
+              </div>
+              <div class="swatch">
+                <div class="candy ridges" style="--c: #faf6eb"></div>
+                <b>Soft Cream</b><code>#FAF6EB</code
+                ><small>Картки · панелі</small>
+              </div>
+              <div class="swatch">
+                <div class="candy" style="--c: #161618"></div>
+                <b>Luxury Black</b><code>#161618</code
+                ><small>Контрастний тон ТЗ</small>
+              </div>
+            </div>
+          </div>
+          <p class="caption">
+            Кольори звірено з CSS v10; Luxury Black — додатковий тон із
+            технічного завдання, не базовий CSS-токен v10. Об’ємні цукерки —
+            CSS-ілюстрації з точним базовим HEX, світло й тіні є декоративними.
+          </p>
+        </div>
+      </section>
+      <section class="section light compact">
+        <div class="wrap">
+          <div class="eyebrow">10 — UI Kit</div>
+          <div class="feature-title">
+            <h2>Мова інтерфейсу</h2>
+            <p>
+              Стан компонента має бути впізнаваним, а ключова дія — помітною.
+              Приклади відтворюють кольори, форму та логіку оригіналу.
+            </p>
+          </div>
+          <div class="kit-grid space">
+            <div class="kit-box">
+              <h3>Дії та стани</h3>
+              <div class="button-row">
+                <span class="kit-button">До кошика</span
+                ><span class="kit-button hovered">Hover</span
+                ><span class="kit-button inactive">Недоступно</span>
+              </div>
+              <div class="button-row">
+                <span class="kit-button gold">Обрати подарунок</span
+                ><span class="kit-qty">− &nbsp; 1 &nbsp; +</span
+                ><span class="kit-heart" aria-label="Не вибрано">♡</span
+                ><span class="kit-heart" aria-label="Вибрано">♥</span>
+              </div>
+              <p class="small muted">
+                Контрастні CTA · лічильник · обране · межі кількості 1–99.
+              </p>
+            </div>
+            <div class="kit-box">
+              <h3>Пошук і фільтри</h3>
+              <div class="kit-input">Знайти товар</div>
+              <div class="button-row" style="margin-top: 15px">
+                <span class="kit-outline selected">Подарункові набори</span
+                ><span class="kit-outline">Крафтові цукерки</span
+                ><span class="kit-outline">12 шт.</span>
+              </div>
+              <p class="small muted">
+                Активний стан — не лише колір: підпис, межа та візуальна
+                ієрархія.
+              </p>
+            </div>
+            <div class="kit-box" style="grid-column: 1/-1">
+              <h3>Іконографіка переваг</h3>
+              <div class="kit-icons">
+                <div>
+                  <img
+                    data-asset="images/icon236.png"
+                    alt=""
+                    src="assets/mity/images/icon236.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
+                    decoding="async"
+                  /><small>Ручна робота</small>
+                </div>
+                <div>
+                  <img
+                    data-asset="images/icon562.png"
+                    alt=""
+                    src="assets/mity/images/icon562.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
+                    decoding="async"
+                  /><small>Свіжість</small>
+                </div>
+                <div>
+                  <img
+                    data-asset="images/icon887.png"
+                    alt=""
+                    src="assets/mity/images/icon887.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
+                    decoding="async"
+                  /><small>Без консервантів</small>
+                </div>
+                <div>
+                  <img
+                    data-asset="images/icon1210.png"
+                    alt=""
+                    src="assets/mity/images/icon1210.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
+                    decoding="async"
+                  /><small>Різноманіття смаків</small>
+                </div>
+                <div>
+                  <img
+                    data-asset="images/icon1539.png"
+                    alt=""
+                    src="assets/mity/images/icon1539.webp"
+                    width="160"
+                    height="160"
+                    loading="lazy"
+                    decoding="async"
+                  /><small>Готово до дарування</small>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section dark" id="experience">
+        <div class="wrap">
+          <div class="eyebrow">11 — Signature feature</div>
+          <div class="split center">
+            <div>
+              <h2>Шоколадний сомельє</h2>
+              <p class="lede">
+                Не потрібно знатися на шоколаді, щоб обрати уважний подарунок.
+              </p>
+              <p class="space">
+                Замість довгого перегляду асортименту — послідовний діалог.
+                Кожне запитання має одну відповідь; можна повернутися на
+                попередній крок або почати спочатку.
+              </p>
+            </div>
+            <div class="imagebox square">
+              <img
+                data-asset="images/product/02_close-up.webp"
+                alt="Апетитні шоколадні цукерки крупним планом"
+                src="assets/mity/images/product/02_close-up.webp"
+                width="1254"
+                height="1254"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+          <div class="quiz-steps space">
+            <div><b>01</b><span>Для кого подарунок?</span></div>
+            <div><b>02</b><span>Яке враження створити?</span></div>
+            <div><b>03</b><span>Який смаковий профіль?</span></div>
+            <div><b>04</b><span>Який бюджет?</span></div>
+          </div>
+          <div class="frame-shell space">
+            <div class="browser-top">
+              <i></i><i></i><i></i><span>Інтерактивне демо · Сомельє</span>
+            </div>
+            <div
+              class="frame-stage"
+              id="quiz-demo"
+              data-page="index.html"
+              data-width="1250"
+              data-height="430"
+              data-focus="quiz"
+            >
+              <div class="frame-placeholder">
+                <img
+                  data-asset="images/Hero_01.png"
+                  alt=""
+                  src="assets/mity/images/Hero_01.webp"
+                  width="1700"
+                  height="956"
+                  loading="lazy"
+                  decoding="async"
+                /><span>Шоколадний сомельє</span>
+              </div>
+            </div>
+          </div>
+          <div class="frame-actions">
+            <p>
+              Спробуйте відповісти на чотири запитання. Використано фактичну
+              логіку v10.
+            </p>
+            <button
+              class="utility reset-demo"
+              data-target="quiz-demo"
+              type="button"
+            >
+              Почати знову
+            </button>
+          </div>
+          <div class="callout space">
+            <div>
+              <h3>Рекомендаційні ознаки</h3>
+              <p>Перші три відповіді формують оцінку відповідності.</p>
+            </div>
+            <div>
+              <h3>Бюджет — межа</h3>
+              <p>
+                Фільтрує чотири основні набори головної сторінки; найвища оцінка
+                визначає результат.
+              </p>
+            </div>
+            <div>
+              <h3>Без тиску</h3>
+              <p>
+                Демо-промокод не створює реальної знижки та не змінює суму
+                кошика.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section darker">
+        <div class="wrap">
+          <div class="eyebrow">12 — Taste dashboard</div>
+          <div class="feature-title">
+            <h2>Архітектура смаку</h2>
+            <p>
+              Чотири цукерки порівнюються за одними параметрами. Шкали й числові
+              значення роблять вибір конкретним навіть без дегустації.
+            </p>
+          </div>
+          <div
+            class="compare-scroll space"
+            role="region"
+            aria-label="Порівняльна таблиця смаків"
+            tabindex="0"
+          >
+            <table class="taste-table">
+              <thead>
+                <tr>
+                  <th scope="col">Характеристика</th>
+                  <th scope="col">
+                    <img
+                      data-asset="images/macro_01.webp"
+                      alt=""
+                      src="assets/mity/images/macro_01.webp"
+                      width="900"
+                      height="900"
+                      loading="lazy"
+                      decoding="async"
+                    />Класичний трюфель
+                  </th>
+                  <th scope="col">
+                    <img
+                      data-asset="images/macro_02.webp"
+                      alt=""
+                      src="assets/mity/images/macro_02.webp"
+                      width="900"
+                      height="900"
+                      loading="lazy"
+                      decoding="async"
+                    />Малинова ніжність
+                  </th>
+                  <th scope="col">
+                    <img
+                      data-asset="images/macro_03.webp"
+                      alt=""
+                      src="assets/mity/images/macro_03.webp"
+                      width="900"
+                      height="900"
+                      loading="lazy"
+                      decoding="async"
+                    />Шоколадна насолода
+                  </th>
+                  <th scope="col">
+                    <img
+                      data-asset="images/macro_04.webp"
+                      alt=""
+                      src="assets/mity/images/macro_04.webp"
+                      width="900"
+                      height="900"
+                      loading="lazy"
+                      decoding="async"
+                    />Горіхове праліне
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Вміст какао</th>
+                  <td>70 %</td>
+                  <td>28 %</td>
+                  <td>72 %</td>
+                  <td>34 %</td>
+                </tr>
+                <tr>
+                  <th scope="row">Товщина корпусу</th>
+                  <td>≈ 2,5 мм</td>
+                  <td>≈ 2 мм</td>
+                  <td>≈ 2 мм</td>
+                  <td>≈ 2 мм</td>
+                </tr>
+                <tr>
+                  <th scope="row">Насиченість какао</th>
+                  <td data-rate="10">10/10</td>
+                  <td data-rate="4">4/10</td>
+                  <td data-rate="8">8/10</td>
+                  <td data-rate="6">6/10</td>
+                </tr>
+                <tr>
+                  <th scope="row">Фруктова яскравість</th>
+                  <td data-rate="2">2/10</td>
+                  <td data-rate="10">10/10</td>
+                  <td data-rate="8">8/10</td>
+                  <td data-rate="2">2/10</td>
+                </tr>
+                <tr>
+                  <th scope="row">Декор</th>
+                  <td>Какао-пудра</td>
+                  <td>Сублімована малина</td>
+                  <td>Глянцева глазур</td>
+                  <td>Подрібнений фундук</td>
+                </tr>
+                <tr>
+                  <th scope="row">Текстура</th>
+                  <td>Кремова, шовковиста</td>
+                  <td>Ніжна, ягідна</td>
+                  <td>Ніжна, фруктова</td>
+                  <td>Кремова з хрустом</td>
+                </tr>
+                <tr>
+                  <th scope="row">Температура подачі</th>
+                  <td>18–20 °C</td>
+                  <td>18–20 °C</td>
+                  <td>18–20 °C</td>
+                  <td>18–20 °C</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p class="caption">
+            Демонстраційні характеристики з каталогу v10. Температура подачі не
+            дорівнює температурі зберігання. На вузькому екрані таблиця
+            прокручується горизонтально.
+          </p>
+          <div class="callout space">
+            <div>
+              <h3>Візуальні орієнтири</h3>
+              <p>
+                Фото в розрізі показують текстуру; відсотки та мм дають однакові
+                одиниці порівняння.
+              </p>
+            </div>
+            <div>
+              <h3>Дві шкали 0–10</h3>
+              <p>
+                Насиченість какао і фруктова яскравість — візуально та числово.
+              </p>
+            </div>
+            <div>
+              <h3>Контекст каталогу</h3>
+              <p>
+                Дашборд розташовано безпосередньо під поштучними цукерками, а не
+                на окремій сторінці.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="catalog">
+        <div class="wrap">
+          <div class="eyebrow">13 — Каталог</div>
+          <div class="feature-title">
+            <h2>Контроль над вибором</h2>
+            <p>
+              Категорії, кількість у наборі, пошуковий запит та сортування
+              формують зрозумілу систему навігації.
+            </p>
+          </div>
+          <div class="frame-shell space">
+            <div class="browser-top">
+              <i></i><i></i><i></i><span>Каталог · v10</span>
+            </div>
+            <div
+              class="frame-stage"
+              id="catalog-demo"
+              data-page="catalog.html?category=gifts"
+              data-width="1320"
+              data-height="830"
+            >
+              <div class="frame-placeholder">
+                <img
+                  data-asset="images/box_01.png"
+                  alt=""
+                  src="assets/mity/images/box_01.webp"
+                  width="900"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                /><span>Каталог</span>
+              </div>
+            </div>
+          </div>
+          <div class="frame-actions">
+            <p>
+              Змініть фільтр, пошук, сортування або відкрийте товар. Стан
+              передається з каталогу в PDP і назад.
+            </p>
+            <button
+              class="utility reset-demo"
+              data-target="catalog-demo"
+              type="button"
+            >
+              Скинути демо
+            </button>
+          </div>
+          <div class="split space">
+            <div>
+              <h3>Картка каталогу</h3>
+              <div class="frame-shell space" style="max-width: 410px">
+                <div class="browser-top">
+                  <i></i><i></i><i></i><span>Картка товару · v10</span>
+                </div>
+                <div
+                  class="frame-stage"
+                  data-page="catalog.html?category=gifts"
+                  data-width="390"
+                  data-height="560"
+                  data-focus="card"
+                  data-static="true"
+                >
+                  <div class="frame-placeholder">
+                    <img
+                      data-asset="images/box_01.png"
+                      alt=""
+                      src="assets/mity/images/box_01.webp"
+                      width="900"
+                      height="720"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+              </div>
+              <p class="caption">
+                Оригінальна картка каталогу: фотографія, обране, опис, ціна, CTA
+                і швидке замовлення.
+              </p>
+            </div>
+            <div class="detail-list">
+              <div>
+                <span class="num">1</span>
+                <div>
+                  <h4>Фото + назва</h4>
+                  <p>
+                    Візуальне розпізнавання, кількість цукерок та вхід на PDP.
+                  </p>
+                </div>
+              </div>
+              <div>
+                <span class="num">2</span>
+                <div>
+                  <h4>Обране</h4>
+                  <p>
+                    Сердечко з видимим станом, синхронізоване з панеллю та
+                    лічильником.
+                  </p>
+                </div>
+              </div>
+              <div>
+                <span class="num">3</span>
+                <div>
+                  <h4>Короткий опис</h4>
+                  <p>
+                    Допомагає відрізнити набори без читання всіх характеристик.
+                  </p>
+                </div>
+              </div>
+              <div>
+                <span class="num">4</span>
+                <div>
+                  <h4>Ціна й CTA</h4>
+                  <p>Сума видима поруч із прямою дією додавання до кошика.</p>
+                </div>
+              </div>
+              <div>
+                <span class="num">5</span>
+                <div>
+                  <h4>Швидке замовлення</h4>
+                  <p>
+                    Іконки Viber та Telegram: демонстраційний альтернативний
+                    шлях.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section light" id="pdp">
+        <div class="wrap">
+          <div class="eyebrow">14 — Product Detail Page</div>
+          <div class="feature-title">
+            <h2>Деталі створюють довіру</h2>
+            <p>
+              Єдиний шаблон PDP обслуговує 20 товарних ID з локального реєстру.
+              Основний набір — найповніше опрацьований сценарій.
+            </p>
+          </div>
+          <div class="frame-shell space">
+            <div class="browser-top">
+              <i></i><i></i><i></i><span>Велике асорті «Мить» · PDP</span>
+            </div>
+            <div
+              class="frame-stage"
+              id="pdp-demo"
+              data-page="product.html?id=box_01"
+              data-width="1320"
+              data-height="940"
+            >
+              <div class="frame-placeholder">
+                <img
+                  data-asset="images/product/01_main.webp"
+                  alt=""
+                  src="assets/mity/images/product/01_main.webp"
+                  width="1254"
+                  height="1254"
+                  loading="lazy"
+                  decoding="async"
+                /><span>Сторінка товару</span>
+              </div>
+            </div>
+          </div>
+          <div class="frame-actions">
+            <p>
+              Наведіть курсор на фото, змініть фотографію, варіант, кількість чи
+              вкладку. Додайте товар до кошика.
+            </p>
+            <button
+              class="utility reset-demo"
+              data-target="pdp-demo"
+              type="button"
+            >
+              Скинути демо
+            </button>
+          </div>
+          <div class="split space">
+            <div>
+              <h3>Анатомія сторінки</h3>
+              <div class="detail-list">
+                <div>
+                  <span class="num">1</span>
+                  <div>
+                    <h4>Галерея</h4>
+                    <p>
+                      Основне фото, macro та lifestyle — для box_01. Для інших
+                      товарів — наявні фото без дублювання.
+                    </p>
+                  </div>
+                </div>
+                <div>
+                  <span class="num">2</span>
+                  <div>
+                    <h4>Ієрархія рішення</h4>
+                    <p>
+                      Артикул, назва, коротка інформація, ціна, акційні умови.
+                    </p>
+                  </div>
+                </div>
+                <div>
+                  <span class="num">3</span>
+                  <div>
+                    <h4>Варіанти набору</h4>
+                    <p>
+                      Напрям до окремих товарів тієї ж кількості; у box_01 — два
+                      альтернативні набори по 12.
+                    </p>
+                  </div>
+                </div>
+                <div>
+                  <span class="num">4</span>
+                  <div>
+                    <h4>Кількість і сума</h4>
+                    <p>
+                      Цілі 1–99. Автоматичний перерахунок. Активна кнопка кошика
+                      у v10.
+                    </p>
+                  </div>
+                </div>
+                <div>
+                  <span class="num">5</span>
+                  <div>
+                    <h4>Вкладки та рекомендації</h4>
+                    <p>
+                      Опис · характеристики · склад і алергени · доставка й
+                      оплата · відгуки · FAQ. Схожі та супутні товари.
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <h3>Переконливе фото</h3>
+              <div class="photo-pair space">
+                <figure class="imagebox">
+                  <img
+                    data-asset="images/product/01_main.webp"
+                    alt="Загальний вигляд подарункового набору"
+                    src="assets/mity/images/product/01_main.webp"
+                    width="1254"
+                    height="1254"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+                <figure class="imagebox">
+                  <img
+                    data-asset="images/product/02_close-up.webp"
+                    alt="Текстура шоколаду крупним планом"
+                    src="assets/mity/images/product/02_close-up.webp"
+                    width="1254"
+                    height="1254"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </figure>
+              </div>
+              <div class="imagebox wide" style="margin-top: 12px">
+                <img
+                  data-asset="images/product/03_lifestyle.webp"
+                  alt="Набір шоколаду в життєвому контексті"
+                  src="assets/mity/images/product/03_lifestyle.webp"
+                  width="1254"
+                  height="1254"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <p class="caption">
+                Оригінальні три фото галереї box_01 у затвердженому порядку.
+              </p>
+              <div class="rule"></div>
+              <h3>Збільшення ×2,5</h3>
+              <p class="small" style="margin-top: 12px">
+                У v10 курсор визначає область збільшення всередині основного
+                фотоблоку. При відведенні — плавне повернення. На сенсорних
+                екранах hover-ефект не заважає прокручуванню. Модальне
+                збільшення 100% / 200% залишається окремим доступним режимом.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section dark" id="cart">
+        <div class="wrap">
+          <div class="eyebrow">15 — Shopping Cart</div>
+          <div class="feature-title">
+            <h2>Вибір під контролем</h2>
+            <p>
+              Кошик v10 — робочий локальний сценарій, а не статичний макет.
+              Людина бачить, що саме купує, як формується сума та чого бракує до
+              безкоштовної доставки.
+            </p>
+          </div>
+          <div class="frame-shell space">
+            <div class="browser-top">
+              <i></i><i></i><i></i><span>Кошик · інтерактивний приклад</span>
+            </div>
+            <div
+              class="frame-stage"
+              id="cart-demo"
+              data-page="cart.html"
+              data-width="1320"
+              data-height="860"
+              data-seed="cart"
+            >
+              <div class="frame-placeholder">
+                <img
+                  data-asset="images/box_01.png"
+                  alt=""
+                  src="assets/mity/images/box_01.webp"
+                  width="900"
+                  height="720"
+                  loading="lazy"
+                  decoding="async"
+                /><span>Кошик з тестовими товарами</span>
+              </div>
+            </div>
+          </div>
+          <div class="frame-actions">
+            <p>
+              Змініть кількість, видаліть товар, оберіть доставку або прокрутіть
+              до демооформлення. Не вводьте реальні контактні дані.
+            </p>
+            <button
+              class="utility reset-demo"
+              data-target="cart-demo"
+              type="button"
+            >
+              Відновити приклад
+            </button>
+          </div>
+          <div class="callout space">
+            <div>
+              <h3>Склад та кількість</h3>
+              <p>
+                Редагування позицій 1–99, одиничне видалення, очищення з
+                підтвердженням. Лічильник показує кількість одиниць.
+              </p>
+            </div>
+            <div>
+              <h3>Прозора вигода</h3>
+              <p>
+                Кожен набір box_01 додає 2 акційні цукерки за 0 грн. Прогрес до
+                1 200 грн, доставка ROZETKA 49 грн або безкоштовно від порогу.
+              </p>
+            </div>
+            <div>
+              <h3>Чесний підсумок</h3>
+              <p>
+                Для Нової пошти та Укрпошти до порогу — за тарифами перевізника;
+                показано суму без невідомої доставки.
+              </p>
+            </div>
+          </div>
+          <div class="rule space"></div>
+          <div class="split center">
+            <div>
+              <h3>Завершення, яке не вводить в оману</h3>
+              <p class="space">
+                Тестова форма перевіряє обов’язкові поля, спосіб доставки та
+                оплати. Після успішного демооформлення створюється локальний
+                підсумок замовлення, кошик очищується. Реальна оплата та
+                надсилання відсутні; контактні поля не записуються в підсумок.
+              </p>
+              <p class="caption">
+                Приклад підтвердження нижче сформовано з тестових позицій за
+                правилами v10. Номер умовний.
+              </p>
+            </div>
+            <div class="frame-shell">
+              <div class="browser-top">
+                <i></i><i></i><i></i><span>Підтвердження</span>
+              </div>
+              <div
+                class="frame-stage"
+                data-page="success.html"
+                data-width="1050"
+                data-height="820"
+                data-seed="success"
+                data-static="true"
+              >
+                <div class="frame-placeholder">
+                  <span>Демооформлення завершено</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section" id="states">
+        <div class="wrap">
+          <div class="eyebrow">16 — Системні стани</div>
+          <div class="feature-title">
+            <h2>Коли щось іде не за планом</h2>
+            <p>
+              Порожні результати та порожній кошик мають зрозумілу наступну дію.
+              Це не «тупики», а точки повернення до вибору.
+            </p>
+          </div>
+          <div class="split space">
+            <figure>
+              <div class="frame-shell">
+                <div class="browser-top">
+                  <i></i><i></i><i></i><span>Пошук без результатів</span>
+                </div>
+                <div
+                  class="frame-stage"
+                  data-page="catalog.html?category=all&q=zzz_mity_demo"
+                  data-width="1150"
+                  data-height="680"
+                  data-focus="empty"
+                  data-static="true"
+                >
+                  <div class="frame-placeholder">
+                    <span>Нічого не знайдено</span>
+                  </div>
+                </div>
+              </div>
+              <figcaption class="caption">
+                Нічого не знайдено → змінити запит, скинути фільтри або
+                переглянути набори.
+              </figcaption>
+            </figure>
+            <figure>
+              <div class="frame-shell">
+                <div class="browser-top">
+                  <i></i><i></i><i></i><span>Порожній кошик</span>
+                </div>
+                <div
+                  class="frame-stage"
+                  data-page="cart.html"
+                  data-width="1150"
+                  data-height="680"
+                  data-static="true"
+                >
+                  <div class="frame-placeholder">
+                    <span>Ваш кошик поки порожній</span>
+                  </div>
+                </div>
+              </div>
+              <figcaption class="caption">
+                Порожній кошик → перейти до каталогу. Аналогічний принцип
+                застосовано до обраного.
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+      <section class="section dark" id="responsive">
+        <div class="wrap">
+          <div class="eyebrow">17 — Desktop & Mobile Experience</div>
+          <div class="feature-title">
+            <h2>Один бренд. Різні екрани.</h2>
+            <p>
+              Медіазапити, гнучкі сітки, липка навігація та адаптивні компоненти
+              зберігають зв’язність сценарію на різних ширинах. Мокапи
+              відтворюють viewport, а не фізичний пристрій.
+            </p>
+          </div>
+          <div class="space">
+            <div
+              class="nav-tabs"
+              role="group"
+              aria-label="Десктопна демонстрація"
+            >
+              <button
+                type="button"
+                data-demo-target="desktop-demo"
+                data-route="index.html"
+                aria-pressed="true"
+              >
+                Головна</button
+              ><button
+                type="button"
+                data-demo-target="desktop-demo"
+                data-route="catalog.html"
+                aria-pressed="false"
+              >
+                Каталог</button
+              ><button
+                type="button"
+                data-demo-target="desktop-demo"
+                data-route="product.html?id=box_01"
+                aria-pressed="false"
+              >
+                Товар</button
+              ><button
+                type="button"
+                data-demo-target="desktop-demo"
+                data-route="cart.html"
+                aria-pressed="false"
+              >
+                Кошик
+              </button>
+            </div>
+            <div class="frame-shell">
+              <div class="browser-top">
+                <i></i><i></i><i></i><span>Desktop · 1320 px</span>
+              </div>
+              <div
+                class="frame-stage"
+                id="desktop-demo"
+                data-page="index.html"
+                data-width="1320"
+                data-height="850"
+                data-seed="cart"
+              >
+                <div class="frame-placeholder">
+                  <img
+                    data-asset="images/hero.png"
+                    alt=""
+                    src="assets/mity/images/hero.webp"
+                    width="1672"
+                    height="941"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+              </div>
+            </div>
+            <div class="frame-actions">
+              <p>
+                Повноцінний локальний перегляд п’яти сторінок v10 у межах
+                презентації.
+              </p>
+              <button
+                class="utility reset-demo"
+                data-target="desktop-demo"
+                type="button"
+              >
+                Скинути перегляд
+              </button>
+            </div>
+          </div>
+          <div
+            class="mobile-scroll-controls"
+            id="mobile-scroll-controls"
+            hidden
+            role="group"
+            aria-label="Керування автопрокруткою мобільних макетів"
+          >
+            <button
+              class="utility primary-scroll"
+              type="button"
+              id="mobile-scroll-toggle"
+            >
+              Пауза
+            </button>
+            <button class="utility" type="button" id="mobile-scroll-replay">
+              Повторити
+            </button>
+            <span id="mobile-scroll-status" role="status" aria-live="polite"
+              >Готово до демонстрації</span
+            >
+          </div>
+          <div class="mobile-grid space">
+            <figure>
+              <div class="frame-shell phone">
+                <div class="browser-top"><i></i></div>
+                <div
+                  class="frame-stage"
+                  data-page="index.html"
+                  data-width="390"
+                  data-height="844"
+                >
+                  <div class="frame-placeholder">
+                    <img
+                      data-asset="images/hero.png"
+                      alt=""
+                      src="assets/mity/images/hero.webp"
+                      width="1672"
+                      height="941"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+              </div>
+              <figcaption class="caption">
+                Головна · мобільна навігація
+              </figcaption>
+            </figure>
+            <figure>
+              <div class="frame-shell phone">
+                <div class="browser-top"><i></i></div>
+                <div
+                  class="frame-stage"
+                  data-page="catalog.html"
+                  data-width="390"
+                  data-height="844"
+                >
+                  <div class="frame-placeholder">
+                    <img
+                      data-asset="images/box_02.png"
+                      alt=""
+                      src="assets/mity/images/box_02.webp"
+                      width="900"
+                      height="720"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+              </div>
+              <figcaption class="caption">Каталог · пошук і фільтри</figcaption>
+            </figure>
+            <figure>
+              <div class="frame-shell phone">
+                <div class="browser-top"><i></i></div>
+                <div
+                  class="frame-stage"
+                  data-page="product.html?id=box_01"
+                  data-width="390"
+                  data-height="844"
+                >
+                  <div class="frame-placeholder">
+                    <img
+                      data-asset="images/product/01_main.webp"
+                      alt=""
+                      src="assets/mity/images/product/01_main.webp"
+                      width="1254"
+                      height="1254"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+              </div>
+              <figcaption class="caption">
+                PDP · галерея та послідовна ієрархія
+              </figcaption>
+            </figure>
+            <figure>
+              <div class="frame-shell phone">
+                <div class="browser-top"><i></i></div>
+                <div
+                  class="frame-stage"
+                  data-page="cart.html"
+                  data-width="390"
+                  data-height="844"
+                  data-seed="cart"
+                >
+                  <div class="frame-placeholder">
+                    <img
+                      data-asset="images/box_01.png"
+                      alt=""
+                      src="assets/mity/images/box_01.webp"
+                      width="900"
+                      height="720"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                </div>
+              </div>
+              <figcaption class="caption">
+                Кошик · управління товарами
+              </figcaption>
+            </figure>
+          </div>
+          <div class="callout space">
+            <div>
+              <h3>Навігація</h3>
+              <p>
+                Мобільне меню, видимі лічильники обраного та кошика; спільні
+                патерни.
+              </p>
+            </div>
+            <div>
+              <h3>Контент</h3>
+              <p>
+                Галерея, картки й checkout переходять до компактних колонок;
+                таблиця смаків прокручується.
+              </p>
+            </div>
+            <div>
+              <h3>Функціональність</h3>
+              <p>
+                Для iOS передбачено окремий scroll shell. Поведінку Safari та
+                Telegram на реальному iPhone слід підтвердити окремо.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section light">
+        <div class="wrap">
+          <div class="eyebrow">18 — Результат</div>
+          <div class="split center">
+            <div>
+              <h2>Дизайн, що працює</h2>
+              <p class="lede">
+                Від брендової ідеї до цілісного демонстраційного e-commerce.
+              </p>
+              <p class="space">
+                У результаті створено локальний сайт: каталог, фільтри,
+                рекомендаційний квіз, порівняння смаків, універсальний PDP,
+                обране та завершений демонстраційний сценарій кошика.
+              </p>
+              <p class="space small muted">
+                Оцінювання результату: відповідність ТЗ та функціональним
+                сценаріям. Даних реальних продажів, конверсій чи
+                юзабіліті-досліджень немає. Відгуки та характеристики, позначені
+                як демонстраційні, такими й залишаються.
+              </p>
+            </div>
+            <div class="imagebox tall">
+              <img
+                data-asset="images/box_05.webp"
+                alt="Подарункова коробка шоколадних цукерок"
+                src="assets/mity/images/box_05.webp"
+                width="900"
+                height="720"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+          <!-- <div class="rule space"></div>
+          <h3>Джерела кейсу</h3>
+          <p class="small muted" style="margin-top: 15px">
+            Mity_TZ_Final(2).docx — ТЗ v1.2 від 18.12.2026, погоджений стан
+            v7.<br />Mity_Home_Catalog_Functional_v10(1).zip — актуальна
+            реалізація v10, джерело верстки, фото, логотипів та інтерактивних
+            сценаріїв. У розбіжностях пріоритет надано фактичній реалізації в
+            архіві.
+          </p>
+          <p class="small muted" style="margin-top: 10px">
+            Вбудовані інтерфейси — оригінальні HTML/CSS/JS v10 із адаптованою
+            маршрутизацією та ізольованим тимчасовим сховищем для кожного демо.
+            Зображення оптимізовано з оригіналів та вбудовано у файл. Жодних
+            зовнішніх викликів.
+          </p>
+        </div> -->
+      </section>
+      <section class="section darker closing">
+        <div class="wrap">
+          <img
+            class="hero-logo"
+            data-asset="images/logo_big_220_main.svg"
+            alt="Мить — крафтові цукерки"
+            src="assets/mity/images/logo_big_220_main.svg"
+            width="220"
+            height="162"
+            loading="lazy"
+            decoding="async"
+          />
+          <h2>Дякую за увагу.</h2>
+          <p class="lede">Кожна мить варта турботи.</p>
+          <div class="rule"></div>
+          <div class="credits">
+            Василина Кузьєва · UI/UX Designer<br />Навчальний проєкт · 2026
+          </div>
+          <a class="utility" href="#top">На початок ↑</a
+          ><a class="utility portfolio-return" href="portfolio/index.html"
+            >До портфоліо</a
+          >
+        </div>
+      </section>
+    </main>
+    <button
+      class="utility exit-capture"
+      id="exit-capture"
+      type="button"
+      title="Вихід із режиму презентації (Esc)"
+    >
+      Вийти з режиму
+    </button>
+    <noscript
+      ><p style="padding: 24px">
+        Для роботи живих інтерактивних інтерфейсів та автопрокрутки увімкніть
+        JavaScript у браузері.
+      </p></noscript
+    >
+  </body>
+</html>

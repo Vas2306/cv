@@ -1,0 +1,2007 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Спільнота Старого Лева — UX/UI кейс | Василина Кузьєва</title>
+    <meta name="description" content="UX/UI кейс Василини Кузьєвої: дизайн адаптивного лендингу спільноти Видавництва Старого Лева. User Flow, дизайн-система, UI Kit та інтерактивний прототип.">
+    <meta name="author" content="Василина Кузьєва">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://vasylyna-kuzieva.netlify.app/vsl.html">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="uk_UA">
+    <meta property="og:site_name" content="Василина Кузьєва — UI/UX Portfolio">
+    <meta property="og:url" content="https://vasylyna-kuzieva.netlify.app/vsl.html">
+    <meta property="og:title" content="Спільнота Старого Лева — UX/UI кейс | Василина Кузьєва">
+    <meta property="og:description" content="UX/UI кейс Василини Кузьєвої: дизайн адаптивного лендингу спільноти Видавництва Старого Лева. User Flow, дизайн-система, UI Kit та інтерактивний прототип.">
+    <meta property="og:image" content="https://vasylyna-kuzieva.netlify.app/assets/vsl/og-cover.jpg">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Адаптивний дизайн лендингу спільноти Старого Лева на ноутбуці та смартфоні">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Спільнота Старого Лева — UX/UI кейс | Василина Кузьєва">
+    <meta name="twitter:description" content="UX/UI кейс Василини Кузьєвої: дизайн адаптивного лендингу спільноти Видавництва Старого Лева. User Flow, дизайн-система, UI Kit та інтерактивний прототип.">
+    <meta name="twitter:image" content="https://vasylyna-kuzieva.netlify.app/assets/vsl/og-cover.jpg">
+    <meta name="twitter:image:alt" content="Адаптивний дизайн лендингу спільноти Старого Лева">
+    <link rel="stylesheet" href="assets/vsl/vsl.css">
+    <script src="assets/vsl/vsl.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "CreativeWork",
+  "@id": "https://vasylyna-kuzieva.netlify.app/vsl.html#case-study",
+  "name": "Спільнота Старого Лева — UX/UI кейс",
+  "description": "UX/UI кейс Василини Кузьєвої: дизайн адаптивного лендингу спільноти Видавництва Старого Лева. User Flow, дизайн-система, UI Kit та інтерактивний прототип.",
+  "url": "https://vasylyna-kuzieva.netlify.app/vsl.html",
+  "inLanguage": "uk",
+  "genre": "UX/UI Design Case Study",
+  "about": [
+    {
+      "@type": "Thing",
+      "name": "UI/UX Design"
+    },
+    {
+      "@type": "Thing",
+      "name": "Web Design"
+    },
+    {
+      "@type": "Thing",
+      "name": "Responsive Design"
+    }
+  ],
+  "image": "https://vasylyna-kuzieva.netlify.app/assets/vsl/og-cover.jpg",
+  "author": {
+    "@type": "Person",
+    "name": "Василина Кузьєва",
+    "url": "https://vasylyna-kuzieva.netlify.app/",
+    "jobTitle": "Junior UI/UX Designer"
+  },
+  "isPartOf": {
+    "@type": "WebSite",
+    "name": "Василина Кузьєва — UI/UX Portfolio",
+    "url": "https://vasylyna-kuzieva.netlify.app/"
+  }
+}
+    </script>
+
+  </head>
+  <body>
+    <aside id="navigation" class="nav" aria-label="Навігація кейсу">
+      <details>
+        <summary>Зміст <span>15 розділів</span></summary>
+        <nav aria-label="Зміст презентації">
+          <a href="#ch01"><span>01</span>Обкладинка</a
+          ><a href="#ch02"><span>02</span>Про проєкт</a
+          ><a href="#ch03"><span>03</span>Виклик та завдання</a
+          ><a href="#ch04"><span>04</span>Для кого створено</a
+          ><a href="#ch05"><span>05</span>Візуальне дослідження</a
+          ><a href="#ch06"><span>06</span>Дизайн-концепція</a
+          ><a href="#ch07"><span>07</span>Архітектура лендингу</a
+          ><a href="#ch08"><span>08</span>Шлях користувача</a
+          ><a href="#ch09"><span>09</span>Колірна палітра</a
+          ><a href="#ch10"><span>10</span>Типографіка</a
+          ><a href="#ch11"><span>11</span>Візуальна мова</a
+          ><a href="#ch12"><span>12</span>Компоненти інтерфейсу</a
+          ><a href="#ch13"><span>13</span>Дизайн лендингу</a
+          ><a href="#ch14"><span>14</span>Адаптивність та взаємодія</a
+          ><a href="#ch15"><span>15</span>Підсумки проєкту</a>
+        </nav>
+      </details>
+      <a href="#ch01" class="back-top" aria-label="На початок">↑</a
+      ><a class="home-link" href="index.html">На головну</a>
+    </aside>
+    <main>
+      <section class="chapter paper cover" id="ch01">
+        <div class="inner">
+          <div class="cover-top">
+            <span>UX/UI DESIGN CASE STUDY</span><span>2026</span>
+          </div>
+          <div class="cover-grid">
+            <div>
+              <div class="brand-mark">
+                <div
+                  class="visual a-ill-brand-dark"
+                ><img class="asset-image" src="assets/vsl/images/ill-brand-dark.svg" alt="Видавництво Старого Лева" width="240" height="45" loading="eager" decoding="async"></div>
+              </div>
+              <h1>Спільнота<br />Старого Лева</h1>
+              <p class="cover-slogan">Більше, ніж просто книжки.</p>
+              <p class="lead">
+                Дизайн цифрового простору для людей, яких об’єднує любов до
+                читання.
+              </p>
+            </div>
+            <div class="cover-art">
+              <div
+                class="visual a-ill-community"
+              ><img class="asset-image" src="assets/vsl/images/ill-community.svg" alt="Ілюстрація читацької спільноти" width="500" height="335" loading="eager" decoding="async" fetchpriority="high"></div>
+            </div>
+          </div>
+
+          <div class="cover-foot">
+            <div>
+              <span class="eyebrow">DESIGNER</span
+              ><strong>Василина Кузьєва</strong>
+            </div>
+            <div>
+              <span class="eyebrow">PROJECT TYPE</span
+              ><strong>Responsive Landing Page</strong>
+            </div>
+            <div>
+              <span class="eyebrow">CONTEXT</span><strong>GoIT × ВСЛ</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="chapter dark" id="ch02">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 02 / ПРО ПРОЄКТ</span><span>ABOUT THE PROJECT</span>
+            </div>
+            <h2>Книжки об’єднують людей.</h2>
+          </header>
+          <div class="two about">
+            <div>
+              <p class="lead">
+                Видавництво Старого Лева — це не лише книжки, а й культура
+                читання, спільні цінності та простір для діалогу.
+              </p>
+              <p>
+                Мета проєкту — створити адаптивний лендинг читацької спільноти,
+                який знайомить користувачів із її можливостями, передає
+                атмосферу бренду та формує зрозумілий шлях до приєднання.
+              </p>
+              <p>
+                Лендинг розроблено в контексті оновлення дизайну основного сайту
+                видавництва.
+              </p>
+            </div>
+            <button
+              type="button"
+              class="visual zoomable a-photo-people photo"
+              data-zoom="photo-people"
+              aria-label="Збільшити: Демонстраційне фото читацької зустрічі"
+              title="Збільшити зображення"
+             data-original="assets/vsl/images/original/photo-people.webp"><img class="asset-image" src="assets/vsl/images/photo-people.webp" alt="Демонстраційне фото читацької зустрічі" width="656" height="366" loading="lazy" decoding="async" data-original-width="656" data-original-height="366"></button>
+          </div>
+          <div class="facts">
+            <div><span>РОЛЬ</span><strong>UX/UI Designer</strong></div>
+            <div><span>ІНСТРУМЕНТ</span><strong>Figma</strong></div>
+            <div><span>ПРОДУКТ</span><strong>Landing Page</strong></div>
+            <div><span>РІК</span><strong>2026</strong></div>
+            <div><span>ФОРМАТ</span><strong>Design Concept</strong></div>
+            <div>
+              <span>АДАПТИВНІСТЬ</span
+              ><strong>Desktop · Tablet · Mobile</strong>
+            </div>
+          </div>
+          <p class="credit">
+            Концептуальна пропозиція дизайну для Видавництва Старого Лева.
+            Розроблено в рамках освітнього партнерства GoIT з видавництвом.
+          </p>
+        </div>
+      </section>
+      <section class="chapter paper" id="ch03">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 03 / ВИКЛИК ТА ЗАВДАННЯ</span
+              ><span>CHALLENGE & GOALS</span>
+            </div>
+            <h2>Від знайомства з брендом до відчуття приналежності.</h2>
+            <p class="lead">
+              Створити не просто інформаційну сторінку, а цифровий простір, який
+              допомагає читачеві відчути себе частиною спільноти.
+            </p>
+          </header>
+          <div class="challenge-table">
+            <div class="challenge-label">
+              <span>ПРОБЛЕМА З БРИФУ</span><span>ДИЗАЙН-РІШЕННЯ</span>
+            </div>
+            <div class="challenge-row">
+              <div>
+                <span class="num">01</span>
+                <h3>Недостатня видимість</h3>
+                <p>
+                  Інформація про спільноту губиться в загальній структурі сайту.
+                </p>
+              </div>
+              <div class="solution">
+                <span class="arrow">→</span>
+                <p>
+                  Окремий лендинг із послідовною інформаційною архітектурою.
+                </p>
+              </div>
+            </div>
+            <div class="challenge-row">
+              <div>
+                <span class="num">02</span>
+                <h3>Нечітка цінність участі</h3>
+                <p>
+                  Користувачеві складно швидко зрозуміти переваги спільноти.
+                </p>
+              </div>
+              <div class="solution">
+                <span class="arrow">→</span>
+                <p>
+                  Зрозумілі переваги, сегментація аудиторії та приклади
+                  активностей.
+                </p>
+              </div>
+            </div>
+            <div class="challenge-row">
+              <div>
+                <span class="num">03</span>
+                <h3>Відсутність окремого шляху залучення</h3>
+                <p>
+                  Немає спеціалізованої посадкової сторінки для нових учасників.
+                </p>
+              </div>
+              <div class="solution">
+                <span class="arrow">→</span>
+                <p>Помітні CTA, коротка анкета та екран підтвердження.</p>
+              </div>
+            </div>
+          </div>
+          <h3 class="subhead">Ключові завдання</h3>
+          <div class="four principles">
+            <div>
+              <h3>Пояснити</h3>
+              <p>Що таке спільнота</p>
+            </div>
+            <div>
+              <h3>Зацікавити</h3>
+              <p>Передати цінність участі</p>
+            </div>
+            <div>
+              <h3>Об’єднати</h3>
+              <p>Створити відчуття близькості</p>
+            </div>
+            <div>
+              <h3>Залучити</h3>
+              <p>Спростити шлях до вступу</p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="chapter mint" id="ch04">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 04 / ДЛЯ КОГО СТВОРЕНО</span
+              ><span>TARGET AUDIENCE</span>
+            </div>
+            <h2>Різні читачі. Спільні цінності.</h2>
+            <p class="lead">
+              Спільнота для тих, хто знаходить у книжках натхнення, нові сенси
+              та можливість бути серед однодумців.
+            </p>
+          </header>
+          <div class="audience-intro">
+            <div>
+              <span class="eyebrow">ОСНОВНА АУДИТОРІЯ</span
+              ><strong>20–45 років</strong>
+            </div>
+            <p>
+              Люди, які регулярно читають або слухають книжки та прагнуть
+              глибшого зв’язку з улюбленим брендом. Вторинна аудиторія — батьки
+              юних читачів і давні друзі ВСЛ.
+            </p>
+          </div>
+          <div class="four audience">
+            <article>
+              <div
+                class="visual a-ill-talk"
+              ><img class="asset-image" src="assets/vsl/images/ill-talk.svg" alt="Шукачі нових сенсів" width="62" height="42" loading="lazy" decoding="async"></div>
+              <h3>Шукачі нових сенсів</h3>
+              <span class="eyebrow">ПОТРЕБА</span>
+              <p>
+                Натхнення, нові історії та можливість обговорювати прочитане.
+              </p>
+              <span class="eyebrow">ЦІННІСТЬ</span>
+              <p>Книжкові клуби та спілкування.</p>
+            </article>
+            <article>
+              <div
+                class="visual a-ill-audio"
+              ><img class="asset-image" src="assets/vsl/images/ill-audio.svg" alt="Поціновувачі аудіокнижок" width="62" height="42" loading="lazy" decoding="async"></div>
+              <h3>Поціновувачі аудіокнижок</h3>
+              <span class="eyebrow">ПОТРЕБА</span>
+              <p>Зручний доступ до книжкового контенту в різних форматах.</p>
+              <span class="eyebrow">ЦІННІСТЬ</span>
+              <p>Аудіокнижки та подкасти.</p>
+            </article>
+            <article>
+              <div
+                class="visual a-ill-girl"
+              ><img class="asset-image" src="assets/vsl/images/ill-girl.svg" alt="Батьки юних читачів" width="62" height="42" loading="lazy" decoding="async"></div>
+              <h3>Батьки юних читачів</h3>
+              <span class="eyebrow">ПОТРЕБА</span>
+              <p>Розвиток любові до читання та спільне дозвілля з дітьми.</p>
+              <span class="eyebrow">ЦІННІСТЬ</span>
+              <p>Сімейні книжкові активності.</p>
+            </article>
+            <article>
+              <div
+                class="visual a-ill-book"
+              ><img class="asset-image" src="assets/vsl/images/ill-book.svg" alt="Давні друзі ВСЛ" width="62" height="42" loading="lazy" decoding="async"></div>
+              <h3>Давні друзі ВСЛ</h3>
+              <span class="eyebrow">ПОТРЕБА</span>
+              <p>Ближче знайомство з видавництвом та його внутрішнім життям.</p>
+              <span class="eyebrow">ЦІННІСТЬ</span>
+              <p>Ексклюзиви, зустрічі та новинки.</p>
+            </article>
+          </div>
+          <div class="values">
+            <h3>Що їх об’єднує?</h3>
+            <p>
+              Любов до читання · Українська культура · Саморозвиток ·
+              Спілкування · Нові відкриття
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="chapter paper" id="ch05">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 05 / ВІЗУАЛЬНЕ ДОСЛІДЖЕННЯ</span
+              ><span>VISUAL RESEARCH</span>
+            </div>
+            <h2>Від візуальних орієнтирів до власної концепції.</h2>
+            <p class="lead">
+              Пошук дизайн-рішень розпочався з вивчення візуальної мови
+              оновленого сайту Видавництва Старого Лева та референсів інших
+              сайтів.
+            </p>
+          </header>
+          <div class="research-layout">
+            <div class="reference">
+              <figure class="">
+                <button
+                  type="button"
+                  class="visual zoomable a-refs"
+                  data-zoom="refs"
+                  aria-label="Збільшити: Референси з Figma"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/refs.webp"><img class="asset-image" src="assets/vsl/images/refs.webp" alt="Підбірка візуальних референсів для дизайн-концепції у Figma" width="450" height="599" loading="lazy" decoding="async" data-original-width="450" data-original-height="599"></button>
+                <figcaption>
+                  <strong>Референси з Figma</strong> · Оновлений сайт ВСЛ та
+                  приклади композицій
+                </figcaption>
+              </figure>
+            </div>
+            <div class="reference-notes">
+              <article>
+                <span class="eyebrow">01 / BRAND REFERENCE</span>
+                <h3>Оновлений сайт ВСЛ</h3>
+                <p>
+                  Збереження впізнаваності бренду через кольори, типографіку,
+                  ілюстративну стилістику та характер комунікації.
+                </p>
+              </article>
+              <article>
+                <span class="eyebrow">02 / CONTENT STRUCTURE</span>
+                <h3>Структура контенту</h3>
+                <p>
+                  Зрозуміла подача переваг через модульні інформаційні блоки.
+                </p>
+              </article>
+              <article>
+                <span class="eyebrow">03 / EDITORIAL LAYOUT</span>
+                <h3>Редакційна композиція</h3>
+                <p>
+                  Поєднання атмосферних фотографій, тексту та вільного простору.
+                </p>
+              </article>
+              <article>
+                <span class="eyebrow">04 / COMMUNITY EXPERIENCE</span>
+                <h3>Цінність спільноти</h3>
+                <p>
+                  Лаконічне пояснення можливостей участі через окремі змістові
+                  картки.
+                </p>
+              </article>
+            </div>
+          </div>
+          <h3 class="subhead">Що стало основою власного рішення?</h3>
+          <div class="takeaways">
+            <ul class="clean">
+              <li>Впізнавана айдентика видавництва.</li>
+              <li>М’яка органічна графіка та книжкові мотиви.</li>
+              <li>Модульна структура інформаційних блоків.</li>
+              <li>Емоційні фотографії та ілюстрації.</li>
+              <li>Баланс функціональності й атмосфери.</li>
+            </ul>
+          </div>
+          <p class="note">
+            Візуальні референси, а не результати конкурентного чи
+            користувацького дослідження. Дизайн основного сайту й айдентика не є
+            авторською роботою в межах цього кейсу.
+          </p>
+        </div>
+      </section>
+      <section class="chapter paper concept" id="ch06">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 06 / ДИЗАЙН-КОНЦЕПЦІЯ</span
+              ><span>DESIGN CONCEPT</span>
+            </div>
+            <h2>Більше, ніж просто книжки.</h2>
+          </header>
+          <div class="concept-art">
+            <div
+              class="visual a-ill-community"
+            ><img class="asset-image" src="assets/vsl/images/ill-community.svg" alt="Ілюстрація спільноти" width="500" height="335" loading="lazy" decoding="async"></div>
+          </div>
+          <div class="concept-statement">
+            <span class="eyebrow">BIG IDEA</span>
+            <h3>Книжка — початок розмови.<br />Спільнота — її продовження.</h3>
+            <p class="lead">
+              Візуальна концепція поєднує камерність книжкового клубу, теплоту
+              живого спілкування та простоту сучасного цифрового інтерфейсу.
+            </p>
+          </div>
+          <div class="four principles">
+            <article>
+              <span class="eyebrow">01</span>
+              <h3>Теплота</h3>
+              <p>
+                Кремові відтінки, м’які форми та асоціації з книжковим папером.
+              </p>
+            </article>
+            <article>
+              <span class="eyebrow">02</span>
+              <h3>Людяність</h3>
+              <p>
+                Ілюстрації та фотографії, що передають атмосферу спілкування.
+              </p>
+            </article>
+            <article>
+              <span class="eyebrow">03</span>
+              <h3>Впізнаваність</h3>
+              <p>Збереження фірмової айдентики та характеру ВСЛ.</p>
+            </article>
+            <article>
+              <span class="eyebrow">04</span>
+              <h3>Простота</h3>
+              <p>Зрозуміла структура, читабельність та послідовні CTA.</p>
+            </article>
+          </div>
+          <div class="vin">
+            <div
+              class="visual a-ill-book-01"
+            ><img class="asset-image" src="assets/vsl/images/ill-book-01.svg" alt="Книжкова віньєтка" width="398" height="99" loading="lazy" decoding="async"></div>
+          </div>
+          <p class="center association">
+            Затишок · Довіра · Натхнення · Спільність
+          </p>
+        </div>
+      </section>
+      <section class="chapter dark" id="ch07">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 07 / АРХІТЕКТУРА ЛЕНДИНГУ</span
+              ><span>INFORMATION ARCHITECTURE</span>
+            </div>
+            <h2>Від першого враження до рішення приєднатися.</h2>
+            <p class="lead">
+              Структура лендингу послідовно відповідає на ключові запитання
+              користувача, розкриває цінність спільноти та допомагає зробити
+              наступний крок.
+            </p>
+          </header>
+          <div class="architecture">
+            <article>
+              <div>
+                <button
+                  type="button"
+                  class="visual zoomable a-section-01-hero"
+                  data-zoom="section-01-hero"
+                  aria-label="Збільшити: Перше враження"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/section-01-hero.webp"><img class="asset-image" src="assets/vsl/images/section-01-hero-1440w.webp" srcset="assets/vsl/images/section-01-hero-720w.webp 720w, assets/vsl/images/section-01-hero-1440w.webp 1440w, assets/vsl/images/section-01-hero-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет лендингу спільноти Старого Лева — перший екран, CTA та навігація" width="2880" height="1005" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1005"></button>
+              </div>
+              <div>
+                <span class="eyebrow">01 / Hero & Navigation</span>
+                <h3>Що це за спільнота?</h3>
+                <p>
+                  Виразна головна ілюстрація, зрозуміла ціннісна пропозиція та
+                  помітний заклик до вступу.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div>
+                <button
+                  type="button"
+                  class="visual zoomable a-section-02-audience"
+                  data-zoom="section-02-audience"
+                  aria-label="Збільшити: Знайти себе серед читачів"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/section-02-audience.webp"><img class="asset-image" src="assets/vsl/images/section-02-audience-1440w.webp" srcset="assets/vsl/images/section-02-audience-720w.webp 720w, assets/vsl/images/section-02-audience-1440w.webp 1440w, assets/vsl/images/section-02-audience-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет секції «Для кого ця спільнота» — картки читацької аудиторії" width="2880" height="1260" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1260"></button>
+              </div>
+              <div>
+                <span class="eyebrow">02 / Target Audience</span>
+                <h3>Чи підходить вона мені?</h3>
+                <p>
+                  Чотири ілюстровані сегменти допомагають користувачеві впізнати
+                  власні читацькі інтереси.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div>
+                <button
+                  type="button"
+                  class="visual zoomable a-section-03-advantages"
+                  data-zoom="section-03-advantages"
+                  aria-label="Збільшити: Цінність участі"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/section-03-advantages.webp"><img class="asset-image" src="assets/vsl/images/section-03-advantages-1440w.webp" srcset="assets/vsl/images/section-03-advantages-720w.webp 720w, assets/vsl/images/section-03-advantages-1440w.webp 1440w, assets/vsl/images/section-03-advantages-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет секції переваг участі в читацькій спільноті" width="2880" height="1412" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1412"></button>
+              </div>
+              <div>
+                <span class="eyebrow">03 / Community Benefits</span>
+                <h3>Що я отримаю?</h3>
+                <p>
+                  Модульна структура переваг полегшує сканування контенту та
+                  пояснює можливості спільноти.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div>
+                <button
+                  type="button"
+                  class="visual zoomable a-section-04-stories"
+                  data-zoom="section-04-stories"
+                  aria-label="Збільшити: Історії, що зближують"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/section-04-stories.webp"><img class="asset-image" src="assets/vsl/images/section-04-stories-1440w.webp" srcset="assets/vsl/images/section-04-stories-720w.webp 720w, assets/vsl/images/section-04-stories-1440w.webp 1440w, assets/vsl/images/section-04-stories-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет секції історій учасників читацької спільноти" width="2880" height="1425" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1425"></button>
+              </div>
+              <div>
+                <span class="eyebrow">04 / Community Stories</span>
+                <h3>Якою може бути моя участь?</h3>
+                <p>
+                  Атмосферні фотографії та демонстраційні історії передають
+                  характер майбутньої спільноти.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div>
+                <button
+                  type="button"
+                  class="visual zoomable a-section-05-events"
+                  data-zoom="section-05-events"
+                  aria-label="Збільшити: Від читання до спілкування"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/section-05-events.webp"><img class="asset-image" src="assets/vsl/images/section-05-events-1440w.webp" srcset="assets/vsl/images/section-05-events-720w.webp 720w, assets/vsl/images/section-05-events-1440w.webp 1440w, assets/vsl/images/section-05-events-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет секції книжкових подій, подкастів та онлайн-зустрічей" width="2880" height="1546" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1546"></button>
+              </div>
+              <div>
+                <span class="eyebrow">05 / Upcoming Events</span>
+                <h3>Що відбувається у спільноті?</h3>
+                <p>
+                  Картки подій об’єднують фотографії, дати, формати зустрічей та
+                  статуси доступу.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div>
+                <button
+                  type="button"
+                  class="visual zoomable a-section-06-faq"
+                  data-zoom="section-06-faq"
+                  aria-label="Збільшити: Менше сумнівів — більше дій"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/section-06-faq.webp"><img class="asset-image" src="assets/vsl/images/section-06-faq-1440w.webp" srcset="assets/vsl/images/section-06-faq-720w.webp 720w, assets/vsl/images/section-06-faq-1440w.webp 1440w, assets/vsl/images/section-06-faq-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет секції поширених запитань (FAQ) лендингу" width="2880" height="1903" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1903"></button>
+              </div>
+              <div>
+                <span class="eyebrow">06 / FAQ & Final CTA</span>
+                <h3>Як приєднатися? Чи є обмеження?</h3>
+                <p>
+                  Акордеон допомагає знайти відповіді, а фінальний CTA завершує
+                  шлях до приєднання.
+                </p>
+              </div>
+            </article>
+            <article>
+              <div>
+                <button
+                  type="button"
+                  class="visual zoomable a-section-07-footer"
+                  data-zoom="section-07-footer"
+                  aria-label="Збільшити: Залишатися на зв’язку"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/section-07-footer.webp"><img class="asset-image" src="assets/vsl/images/section-07-footer-1440w.webp" srcset="assets/vsl/images/section-07-footer-720w.webp 720w, assets/vsl/images/section-07-footer-1440w.webp 1440w, assets/vsl/images/section-07-footer-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет футера лендингу спільноти Старого Лева" width="2880" height="668" loading="lazy" decoding="async" data-original-width="2880" data-original-height="668"></button>
+              </div>
+              <div>
+                <span class="eyebrow">07 / Footer</span>
+                <h3>Де знайти більше інформації?</h3>
+                <p>
+                  Контактна інформація, соціальні мережі та юридичні посилання
+                  формують завершений інформаційний простір.
+                </p>
+              </div>
+            </article>
+          </div>
+          <h3 class="subhead">Логіка сприйняття</h3>
+          <div class="sequence">
+            <span>Знайомство</span><span>Зацікавлення</span
+            ><span>Розуміння цінності</span><span>Емоційне залучення</span
+            ><span>Усунення сумнівів</span><span>Дія</span>
+          </div>
+          <p class="note">
+            CTA розташовані на кількох етапах: користувач може приєднатися, не
+            дочитуючи всю сторінку.
+          </p>
+        </div>
+      </section>
+      <section class="chapter paper" id="ch08">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 08 / ШЛЯХ КОРИСТУВАЧА</span><span>USER FLOW</span>
+            </div>
+            <h2>Простий шлях до книжкового кола.</h2>
+            <p class="lead">
+              Користувач може приєднатися одразу або спочатку дізнатися більше
+              про можливості спільноти.
+            </p>
+          </header>
+          <div class="flowchart" aria-label="Схема шляху користувача">
+            <div class="node endpoint">Відвідування лендингу</div>
+            <div class="down">↓</div>
+            <div class="node interaction">Знайомство з Hero</div>
+            <div class="down">↓</div>
+            <div class="node decision">Готовність приєднатися?</div>
+            <div class="branch">
+              <div>
+                <span class="branch-title">Так ↓</span>
+                <div class="node">
+                  Швидкий шлях<br /><small>CTA першого екрана</small>
+                </div>
+              </div>
+              <div>
+                <span class="branch-title">Ще ні ↓</span>
+                <div class="node">
+                  Детальне знайомство<br /><small
+                    >Переваги, історії, події</small
+                  >
+                </div>
+                <div class="down">↓</div>
+                <div class="node">
+                  FAQ та CTA<br /><small>Усунення сумнівів</small>
+                </div>
+              </div>
+            </div>
+            <div class="merge"></div>
+            <div class="down">↓</div>
+            <div class="node action">Приєднатися</div>
+            <div class="down">↓</div>
+            <div class="node interaction">Pop-up 01 · Заповнення анкети</div>
+            <div class="down">↓</div>
+            <div class="node action">Надсилання анкети</div>
+            <div class="down">↓</div>
+            <div class="node endpoint">Pop-up 02 · Підтвердження участі</div>
+          </div>
+          <h3 class="subhead">Сценарій приєднання</h3>
+          <div class="two popups-large">
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-popup-desktop-form"
+                data-zoom="popup-desktop-form"
+                aria-label="Збільшити: 01 · Анкета вступу"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/original/popup-desktop-form.webp"><img class="asset-image" src="assets/vsl/images/popup-desktop-form-720w.webp" srcset="assets/vsl/images/popup-desktop-form-720w.webp 720w, assets/vsl/images/popup-desktop-form-1440w.webp 1440w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет анкети вступу до спільноти — Desktop" width="2880" height="2048" loading="lazy" decoding="async" data-original-width="2880" data-original-height="2048"></button>
+              <figcaption>
+                <strong>01 · Анкета вступу</strong> · Коротка форма
+              </figcaption>
+            </figure>
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-popup-desktop-success"
+                data-zoom="popup-desktop-success"
+                aria-label="Збільшити: 02 · Підтвердження"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/original/popup-desktop-success.webp"><img class="asset-image" src="assets/vsl/images/popup-desktop-success-720w.webp" srcset="assets/vsl/images/popup-desktop-success-720w.webp 720w, assets/vsl/images/popup-desktop-success-1440w.webp 1440w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет підтвердження вступу до спільноти — Desktop" width="2880" height="2048" loading="lazy" decoding="async" data-original-width="2880" data-original-height="2048"></button>
+              <figcaption>
+                <strong>02 · Підтвердження</strong> · Наступні кроки
+              </figcaption>
+            </figure>
+          </div>
+          <div class="ux-table">
+            <div>
+              <strong>CTA у кількох секціях</strong
+              ><span>Можливість приєднатися в зручний момент</span>
+            </div>
+            <div>
+              <strong>«Безкоштовно · коротка анкета»</strong
+              ><span>Зменшення невизначеності перед вступом</span>
+            </div>
+            <div>
+              <strong>Модальна форма</strong
+              ><span>Збереження контексту сторінки</span>
+            </div>
+            <div>
+              <strong>Вибір книжкових жанрів</strong
+              ><span>Врахування читацьких інтересів</span>
+            </div>
+            <div>
+              <strong>Екран підтвердження</strong
+              ><span>Зрозумілі наступні кроки</span>
+            </div>
+          </div>
+          <p class="note">
+            Спроєктований успішний сценарій. Реєстрація, надсилання листів та
+            інтеграції з Telegram не реалізовані.
+          </p>
+        </div>
+      </section>
+      <section class="chapter paper palette" id="ch09">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 09 / КОЛІРНА ПАЛІТРА</span><span>COLOR PALETTE</span>
+            </div>
+            <h2>Кольори, що розповідають історії.</h2>
+            <p class="lead">
+              Колірна система спирається на фірмову палітру видавництва та
+              доповнюється теплими нейтральними відтінками, що нагадують
+              книжковий папір.
+            </p>
+          </header>
+          <div class="bookshelf">
+            <div class="book-wrap">
+              <div
+                class="book"
+                style="--color: #ee3425; --ink: #ffffff; --book-h: 90%"
+              >
+                <div class="book-rule"></div>
+                <div class="book-title">Енергія</div>
+                <div class="book-rule"></div>
+                <span class="book-no">01</span>
+              </div>
+              <div class="book-code">
+                <i style="background: #ee3425"></i>#EE3425
+              </div>
+            </div>
+            <div class="book-wrap">
+              <div
+                class="book"
+                style="--color: #9dbdb8; --ink: #343c48; --book-h: 100%"
+              >
+                <div class="book-rule"></div>
+                <div class="book-title">Гармонія</div>
+                <div class="book-rule"></div>
+                <span class="book-no">02</span>
+              </div>
+              <div class="book-code">
+                <i style="background: #9dbdb8"></i>#9DBDB8
+              </div>
+            </div>
+            <div class="book-wrap">
+              <div
+                class="book"
+                style="--color: #343c48; --ink: #ffffff; --book-h: 82%"
+              >
+                <div class="book-rule"></div>
+                <div class="book-title">Глибина</div>
+                <div class="book-rule"></div>
+                <span class="book-no">03</span>
+              </div>
+              <div class="book-code">
+                <i style="background: #343c48"></i>#343C48
+              </div>
+            </div>
+            <div class="book-wrap">
+              <div
+                class="book"
+                style="--color: #eee7de; --ink: #343c48; --book-h: 96%"
+              >
+                <div class="book-rule"></div>
+                <div class="book-title">Тепло</div>
+                <div class="book-rule"></div>
+                <span class="book-no">04</span>
+              </div>
+              <div class="book-code">
+                <i style="background: #eee7de"></i>#EEE7DE
+              </div>
+            </div>
+            <div class="book-wrap">
+              <div
+                class="book"
+                style="--color: #f5f0e8; --ink: #343c48; --book-h: 80%"
+              >
+                <div class="book-rule"></div>
+                <div class="book-title">Затишок</div>
+                <div class="book-rule"></div>
+                <span class="book-no">05</span>
+              </div>
+              <div class="book-code">
+                <i style="background: #f5f0e8"></i>#F5F0E8
+              </div>
+            </div>
+            <div class="book-wrap">
+              <div
+                class="book"
+                style="--color: #ffffff; --ink: #343c48; --book-h: 87%"
+              >
+                <div class="book-rule"></div>
+                <div class="book-title">Легкість</div>
+                <div class="book-rule"></div>
+                <span class="book-no">06</span>
+              </div>
+              <div class="book-code">
+                <i style="background: #ffffff"></i>#FFFFFF
+              </div>
+            </div>
+          </div>
+          <div class="palette-key">
+            <article>
+              <i style="background: #ee3425"></i>
+              <div>
+                <span class="eyebrow">ФІРМОВИЙ</span>
+                <h3>Фірмовий червоний</h3>
+                <code>#EE3425</code>
+                <p>Акценти, CTA, ключові дії.</p>
+              </div>
+            </article>
+            <article>
+              <i style="background: #9dbdb8"></i>
+              <div>
+                <span class="eyebrow">ФІРМОВИЙ</span>
+                <h3>М’ятний</h3>
+                <code>#9DBDB8</code>
+                <p>Фонові акценти та спокій.</p>
+              </div>
+            </article>
+            <article>
+              <i style="background: #343c48"></i>
+              <div>
+                <span class="eyebrow">ФІРМОВИЙ</span>
+                <h3>Графітовий</h3>
+                <code>#343C48</code>
+                <p>Типографіка, контраст, футер.</p>
+              </div>
+            </article>
+            <article>
+              <i style="background: #eee7de"></i>
+              <div>
+                <span class="eyebrow">ФІРМОВИЙ</span>
+                <h3>Теплий бежевий</h3>
+                <code>#EEE7DE</code>
+                <p>Зв’язок із фірмовою айдентикою.</p>
+              </div>
+            </article>
+            <article>
+              <i style="background: #f5f0e8"></i>
+              <div>
+                <span class="eyebrow">UI-КОЛІР</span>
+                <h3>Кремовий</h3>
+                <code>#F5F0E8</code>
+                <p>Атмосфера книжкового паперу.</p>
+              </div>
+            </article>
+            <article>
+              <i style="background: #ffffff"></i>
+              <div>
+                <span class="eyebrow">UI-КОЛІР</span>
+                <h3>Білий</h3>
+                <code>#FFFFFF</code>
+                <p>Картки, форми, чистота інтерфейсу.</p>
+              </div>
+            </article>
+          </div>
+          <p class="note">
+            Темний графіт #232B35 — додатковий тон для контрасту. HEX наведено
+            за брифом та описом UI-палітри. Книжкові корінці — концептуальна
+            візуалізація, не обкладинки реальних видань.
+          </p>
+        </div>
+      </section>
+      <section class="chapter beige" id="ch10">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 10 / ТИПОГРАФІКА</span><span>TYPOGRAPHY</span>
+            </div>
+            <h2>Мова книжкового дизайну.</h2>
+          </header>
+          <div class="type-layout">
+            <div>
+              <span class="eyebrow">TYPE FAMILY / 01</span>
+              <h3 class="font-title">Acephimere</h3>
+              <div class="glyphs"><span>Аа</span><span>Її</span></div>
+              <p class="lead">
+                Acephimere — шрифт, обраний як стилістична альтернатива фірмовій
+                гарнітурі Ambulatoria. Він підтримує характер бренду та формує
+                єдину типографічну систему інтерфейсу.
+              </p>
+              <div class="type-styles">
+                <div>
+                  <span style="font-weight: 400; font-style: normal"
+                    >Книжкове коло</span
+                  ><small>Regular</small>
+                </div>
+                <div>
+                  <span style="font-weight: 700; font-style: normal"
+                    >Книжкове коло</span
+                  ><small>Bold</small>
+                </div>
+                <div>
+                  <span style="font-weight: 400; font-style: italic"
+                    >Книжкове коло</span
+                  ><small>Italic</small>
+                </div>
+                <div>
+                  <span style="font-weight: 700; font-style: italic"
+                    >Книжкове коло</span
+                  ><small>Bold Italic</small>
+                </div>
+              </div>
+              <div class="alphabet">
+                А Б В Г Ґ Д Е Є Ж З И І Ї Й К Л М Н О П Р С Т У Ф Х Ц Ч Ш Щ Ь Ю
+                Я<br />а б в г ґ д е є ж з и і ї й к л м н о п р с т у ф х ц ч ш
+                щ ь ю я<br />0123456789 · « » ! ? : ; —
+              </div>
+            </div>
+          </div>
+          <h3 class="subhead">Типографічна ієрархія</h3>
+          <div class="type-scale">
+            <div>
+              <span style="font-size: 47px; line-height: 1.1; font-weight: 700"
+                >Спільнота Старого Лева — більше, ніж просто книжки</span
+              ><small>H1 · 47 px / 110%</small>
+            </div>
+            <div>
+              <span style="font-size: 44px; line-height: 1.1; font-weight: 700"
+                >Для кого ця спільнота?</span
+              ><small>H2 · 44 px / 110%</small>
+            </div>
+            <div>
+              <span style="font-size: 26px; line-height: 1.1; font-weight: 700"
+                >Шукачі нових сенсів</span
+              ><small>H3 · 26 px / 110%</small>
+            </div>
+            <div>
+              <span style="font-size: 16px; line-height: 1.2; font-weight: 400"
+                >Простір для тих, хто любить читати та ділитися
+                враженнями.</span
+              ><small>Text · 16 px / 120%</small>
+            </div>
+            <div>
+              <span style="font-size: 18px; line-height: 1.2; font-weight: 700"
+                >Як приєднатися до спільноти?</span
+              ><small>H5 · 18 px / 120%</small>
+            </div>
+          </div>
+          <div class="type-cta">
+            <span class="red-pill">СТАТИ ЧАСТИНОЮ СПІЛЬНОТИ</span>
+            <p>Безкоштовно · коротка анкета</p>
+          </div>
+          <p class="note">
+            Веб-сторінка використовує локальний Acephimere, якщо він
+            встановлений; інакше — системний шрифт. Типографіку в оригінальних
+            макетах збережено без змін. Гарнітура не вбудована через
+            непідтверджену ліцензію на веб-вбудовування.
+          </p>
+        </div>
+      </section>
+      <section class="chapter mint" id="ch11">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 11 / ВІЗУАЛЬНА МОВА</span
+              ><span>VISUAL LANGUAGE</span>
+            </div>
+            <h2>Атмосфера між рядками.</h2>
+            <p class="lead">
+              Ілюстрації, фотографії та органічна графіка формують емоційний
+              зв’язок із читачем і підтримують відчуття живої книжкової
+              спільноти.
+            </p>
+          </header>
+          <div class="visual-feature">
+            <div>
+              <div
+                class="visual a-ill-community"
+              ><img class="asset-image" src="assets/vsl/images/ill-community.svg" alt="Головна ілюстрація спільноти" width="500" height="335" loading="lazy" decoding="async"></div>
+            </div>
+            <div>
+              <h3>Ілюстрації як спосіб розповісти історію</h3>
+              <p>
+                Образи читачів, книжок і спільного дозвілля допомагають передати
+                характер спільноти ще до знайомства з текстом.
+              </p>
+            </div>
+          </div>
+          <div class="four art-grid">
+            <figure class="">
+              <div
+                class="visual a-ill-talk"
+              ><img class="asset-image" src="assets/vsl/images/ill-talk.svg" alt="Шукачі нових сенсів" width="62" height="42" loading="lazy" decoding="async"></div>
+              <figcaption><strong>Шукачі нових сенсів</strong></figcaption>
+            </figure>
+            <figure class="">
+              <div
+                class="visual a-ill-audio"
+              ><img class="asset-image" src="assets/vsl/images/ill-audio.svg" alt="Поціновувачі аудіокнижок" width="62" height="42" loading="lazy" decoding="async"></div>
+              <figcaption><strong>Поціновувачі аудіокнижок</strong></figcaption>
+            </figure>
+            <figure class="">
+              <div
+                class="visual a-ill-girl"
+              ><img class="asset-image" src="assets/vsl/images/ill-girl.svg" alt="Батьки юних читачів" width="62" height="42" loading="lazy" decoding="async"></div>
+              <figcaption><strong>Батьки юних читачів</strong></figcaption>
+            </figure>
+            <figure class="">
+              <div
+                class="visual a-ill-book"
+              ><img class="asset-image" src="assets/vsl/images/ill-book.svg" alt="Давні друзі ВСЛ" width="62" height="42" loading="lazy" decoding="async"></div>
+              <figcaption><strong>Давні друзі ВСЛ</strong></figcaption>
+            </figure>
+          </div>
+          <h3 class="subhead">Фотографії як емоційний контекст</h3>
+          <p>
+            Камерні зустрічі, природне освітлення та живе спілкування створюють
+            образ простору, до якого хочеться долучитися.
+          </p>
+          <div class="two photo-grid">
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-photo-hist-marry"
+                data-zoom="photo-hist-marry"
+                aria-label="Збільшити: Історія учасниці"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/original/photo-hist-marry.webp"><img class="asset-image" src="assets/vsl/images/photo-hist-marry.webp" alt="Демонстраційне фото учасниці читацької спільноти" width="1136" height="634" loading="lazy" decoding="async" data-original-width="1136" data-original-height="634"></button>
+              <figcaption>
+                <strong>Історія учасниці</strong> · Демонстраційний контент
+              </figcaption>
+            </figure>
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-photo-hist-ol"
+                data-zoom="photo-hist-ol"
+                aria-label="Збільшити: Історія учасника"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/original/photo-hist-ol.webp"><img class="asset-image" src="assets/vsl/images/photo-hist-ol.webp" alt="Демонстраційне фото учасника читацької спільноти" width="1136" height="634" loading="lazy" decoding="async" data-original-width="1136" data-original-height="634"></button>
+              <figcaption>
+                <strong>Історія учасника</strong> · Демонстраційний контент
+              </figcaption>
+            </figure>
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-photo-events-podcast"
+                data-zoom="photo-events-podcast"
+                aria-label="Збільшити: Подкаст"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/original/photo-events-podcast.webp"><img class="asset-image" src="assets/vsl/images/photo-events-podcast.webp" alt="Демонстраційне фото запису книжкового подкасту" width="1136" height="542" loading="lazy" decoding="async" data-original-width="1136" data-original-height="542"></button>
+              <figcaption><strong>Подкаст</strong> · Приклад події</figcaption>
+            </figure>
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-photo-events-zoom"
+                data-zoom="photo-events-zoom"
+                aria-label="Збільшити: Онлайн-зустріч"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/original/photo-events-zoom.webp"><img class="asset-image" src="assets/vsl/images/photo-events-zoom.webp" alt="Демонстраційне фото онлайн-зустрічі читачів" width="1136" height="542" loading="lazy" decoding="async" data-original-width="1136" data-original-height="542"></button>
+              <figcaption>
+                <strong>Онлайн-зустріч</strong> · Приклад події
+              </figcaption>
+            </figure>
+          </div>
+          <h3 class="subhead">Ботанічні мотиви та книжкові віньєтки</h3>
+          <div class="four botanical">
+            <figure class="">
+              <div
+                class="visual a-ill-fl-bg-left"
+              ><img class="asset-image" src="assets/vsl/images/ill-fl-bg-left.svg" alt="Гілочки" width="200" height="268" loading="lazy" decoding="async"></div>
+              <figcaption><strong>Гілочки</strong></figcaption>
+            </figure>
+            <figure class="">
+              <div
+                class="visual a-ill-book-bg"
+              ><img class="asset-image" src="assets/vsl/images/ill-book-bg.svg" alt="Книжковий мотив" width="200" height="155" loading="lazy" decoding="async"></div>
+              <figcaption><strong>Книжковий мотив</strong></figcaption>
+            </figure>
+            <figure class="">
+              <div
+                class="visual a-ill-fl-bg-right"
+              ><img class="asset-image" src="assets/vsl/images/ill-fl-bg-right.svg" alt="Листя" width="200" height="268" loading="lazy" decoding="async"></div>
+              <figcaption><strong>Листя</strong></figcaption>
+            </figure>
+            <figure class="">
+              <div
+                class="visual a-ill-book-01"
+              ><img class="asset-image" src="assets/vsl/images/ill-book-01.svg" alt="Віньєтка" width="398" height="99" loading="lazy" decoding="async"></div>
+              <figcaption><strong>Віньєтка</strong></figcaption>
+            </figure>
+          </div>
+          <p>
+            Делікатна графіка пом’якшує геометрію інтерфейсу, підкреслює
+            книжкову тематику та об’єднує секції.
+          </p>
+          <div class="organic"><div></div></div>
+          <h3>Органічні форми</h3>
+          <p>
+            Плавні контури створюють природні переходи між блоками, зберігаючи
+            цілісність композиції.
+          </p>
+          <h3 class="subhead">Фірмова айдентика</h3>
+          <div class="two logos">
+            <div class="logo-light">
+              <div
+                class="visual a-ill-brand-dark"
+              ><img class="asset-image" src="assets/vsl/images/ill-brand-dark.svg" alt="Фірмовий логотип на світлому фоні" width="240" height="45" loading="lazy" decoding="async"></div>
+            </div>
+            <div class="logo-dark">
+              <div
+                class="visual a-ill-brand-light"
+              ><img class="asset-image" src="assets/vsl/images/ill-brand-light.svg" alt="Фірмовий логотип на темному фоні" width="360" height="64" loading="lazy" decoding="async"></div>
+            </div>
+          </div>
+          <figure class="brand-variants">
+            <button
+              type="button"
+              class="visual zoomable a-brand-variants"
+              data-zoom="brand-variants"
+              aria-label="Збільшити: Варіанти наданого логотипа"
+              title="Збільшити зображення"
+             data-original="assets/vsl/images/brand-variants.webp"><img class="asset-image" src="assets/vsl/images/brand-variants.webp" alt="Варіанти наданого логотипа" width="822" height="359" loading="lazy" decoding="async" data-original-width="822" data-original-height="359"></button>
+            <figcaption>
+              <strong>Варіанти наданого логотипа</strong> · Кольорові та
+              монохромні
+            </figcaption>
+          </figure>
+          <p>
+            У проєкті використано наявну фірмову айдентику Видавництва Старого
+            Лева. Завдання полягало в її послідовному застосуванні в новому
+            цифровому продукті.
+          </p>
+          <p class="credit">
+            Візуальні матеріали проєкту мають комбіноване походження. Фотографії
+            книжкових зустрічей та історії учасників є демонстраційним
+            контентом, створеним для дизайн-концепції. Фірмова айдентика
+            належить Видавництву Старого Лева.
+          </p>
+        </div>
+      </section>
+      <section class="chapter paper" id="ch12">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 12 / КОМПОНЕНТИ ІНТЕРФЕЙСУ</span><span>UI KIT</span>
+            </div>
+            <h2>Цілісність починається з деталей.</h2>
+            <p class="lead">
+              Єдина система компонентів забезпечує візуальну послідовність,
+              передбачуваність взаємодії та адаптацію інтерфейсу до різних
+              пристроїв.
+            </p>
+          </header>
+          <h3 class="subhead">Кнопки та переваги</h3>
+          <div class="two kit-grid">
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-ui-button"
+                data-zoom="ui-button"
+                aria-label="Збільшити: Кнопки"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/ui-button.webp"><img class="asset-image" src="assets/vsl/images/ui-button.webp" alt="UI Kit: кнопки та стани CTA лендингу" width="770" height="388" loading="lazy" decoding="async" data-original-width="770" data-original-height="388"></button>
+              <figcaption>
+                <strong>Кнопки</strong> · Варіанти та розміри
+              </figcaption>
+            </figure>
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-ui-advantages"
+                data-zoom="ui-advantages"
+                aria-label="Збільшити: Компонент переваг"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/ui-advantages.webp"><img class="asset-image" src="assets/vsl/images/ui-advantages.webp" alt="UI Kit: компонент переваги участі у спільноті" width="736" height="628" loading="lazy" decoding="async" data-original-width="736" data-original-height="628"></button>
+              <figcaption>
+                <strong>Компонент переваг</strong> · Типографіка для різних
+                форматів
+              </figcaption>
+            </figure>
+          </div>
+          <h3 class="subhead">Карти контенту</h3>
+          <div class="three kit-tall">
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-ui-card"
+                data-zoom="ui-card"
+                aria-label="Збільшити: Картки аудиторії"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/original/ui-card.webp"><img class="asset-image" src="assets/vsl/images/ui-card.webp" alt="UI Kit: картки читацької аудиторії" width="746" height="1958" loading="lazy" decoding="async" data-original-width="746" data-original-height="1958"></button>
+              <figcaption>
+                <strong>Картки аудиторії</strong> · Адаптивні варіанти
+              </figcaption>
+            </figure>
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-ui-review"
+                data-zoom="ui-review"
+                aria-label="Збільшити: Картки історій"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/original/ui-review.webp"><img class="asset-image" src="assets/vsl/images/ui-review-720w.webp" srcset="assets/vsl/images/ui-review-720w.webp 720w, assets/vsl/images/ui-review-1300w.webp 1300w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="UI Kit: картки історій учасників" width="1300" height="2472" loading="lazy" decoding="async" data-original-width="1300" data-original-height="2472"></button>
+              <figcaption>
+                <strong>Картки історій</strong> · Демонстраційний контент
+              </figcaption>
+            </figure>
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-ui-events"
+                data-zoom="ui-events"
+                aria-label="Збільшити: Картки подій"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/original/ui-events.webp"><img class="asset-image" src="assets/vsl/images/ui-events-720w.webp" srcset="assets/vsl/images/ui-events-720w.webp 720w, assets/vsl/images/ui-events-1324w.webp 1324w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="UI Kit: картки книжкових подій" width="1324" height="2492" loading="lazy" decoding="async" data-original-width="1324" data-original-height="2492"></button>
+              <figcaption>
+                <strong>Картки подій</strong> · Фото, дати та статуси
+              </figcaption>
+            </figure>
+          </div>
+          <h3 class="subhead">Акордеон FAQ</h3>
+          <div class="two kit-grid">
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-ui-question"
+                data-zoom="ui-question"
+                aria-label="Збільшити: Закритий стан"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/ui-question.webp"><img class="asset-image" src="assets/vsl/images/ui-question.webp" alt="UI Kit: закритий стан компонента FAQ" width="736" height="402" loading="lazy" decoding="async" data-original-width="736" data-original-height="402"></button>
+              <figcaption>
+                <strong>Закритий стан</strong> · Collapsed
+              </figcaption>
+            </figure>
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-ui-question-1"
+                data-zoom="ui-question-1"
+                aria-label="Збільшити: Відкритий стан"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/ui-question-1.webp"><img class="asset-image" src="assets/vsl/images/ui-question-1.webp" alt="UI Kit: відкритий стан компонента FAQ" width="736" height="756" loading="lazy" decoding="async" data-original-width="736" data-original-height="756"></button>
+              <figcaption>
+                <strong>Відкритий стан</strong> · Expanded
+              </figcaption>
+            </figure>
+          </div>
+          <h3 class="subhead">Елементи форми</h3>
+          <div class="two kit-grid">
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-ui-name-input"
+                data-zoom="ui-name-input"
+                aria-label="Збільшити: Текстове поле"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/ui-name-input.webp"><img class="asset-image" src="assets/vsl/images/ui-name-input.webp" alt="UI Kit: текстове поле анкети вступу" width="946" height="158" loading="lazy" decoding="async" data-original-width="946" data-original-height="158"></button>
+              <figcaption>
+                <strong>Текстове поле</strong> · Name Input
+              </figcaption>
+            </figure>
+            <figure class="">
+              <button
+                type="button"
+                class="visual zoomable a-ui-checkbox-text"
+                data-zoom="ui-checkbox-text"
+                aria-label="Збільшити: Чекбокс"
+                title="Збільшити зображення"
+               data-original="assets/vsl/images/ui-checkbox-text.webp"><img class="asset-image" src="assets/vsl/images/ui-checkbox-text.webp" alt="UI Kit: чекбокс з текстом у формі вступу" width="344" height="216" loading="lazy" decoding="async" data-original-width="344" data-original-height="216"></button>
+              <figcaption>
+                <strong>Чекбокс</strong> · Обраний / необраний
+              </figcaption>
+            </figure>
+          </div>
+          <h3 class="subhead">Навігація й іконографіка</h3>
+          <figure class="">
+            <button
+              type="button"
+              class="visual zoomable a-section-01-hero"
+              data-zoom="section-01-hero"
+              aria-label="Збільшити: CTA та графічні акценти"
+              title="Збільшити зображення"
+             data-original="assets/vsl/images/original/section-01-hero.webp"><img class="asset-image" src="assets/vsl/images/section-01-hero-1440w.webp" srcset="assets/vsl/images/section-01-hero-720w.webp 720w, assets/vsl/images/section-01-hero-1440w.webp 1440w, assets/vsl/images/section-01-hero-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет лендингу спільноти Старого Лева — перший екран, CTA та навігація" width="2880" height="1005" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1005"></button>
+            <figcaption>
+              <strong>CTA та графічні акценти</strong> · Фрагмент Hero
+            </figcaption>
+          </figure>
+          <p class="note">
+            Оригінальні експорти компонентів із Figma. Не додано станів, яких
+            немає у наданому UI Kit.
+          </p>
+        </div>
+      </section>
+      <section class="chapter dark" id="ch13">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 13 / ДИЗАЙН ЛЕНДИНГУ</span><span>FINAL DESIGN</span>
+            </div>
+            <h2>Історія, що оживає на екрані.</h2>
+            <p class="lead">
+              Візуальна концепція, інформаційна архітектура та система
+              компонентів об’єдналися в адаптивному лендингу читацької
+              спільноти.
+            </p>
+          </header>
+          <div class="browser-frame">
+            <div class="browser-top">
+              <i></i><i></i><i></i><span>Desktop · 1440 px</span>
+            </div>
+            <div class="hero-viewport">
+              <div
+                class="visual a-screen-desktop"
+              ><img class="asset-image" src="assets/vsl/images/screen-desktop-1440w.webp" srcset="assets/vsl/images/screen-desktop-720w.webp 720w, assets/vsl/images/screen-desktop-1440w.webp 1440w, assets/vsl/images/screen-desktop-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Перший екран Desktop" width="2880" height="8997" loading="lazy" decoding="async"></div>
+            </div>
+          </div>
+          <p class="caption">DESKTOP EXPERIENCE · оригінальний макет</p>
+        </div>
+      </section>
+      <section
+        class="design-spread paper"
+        aria-label="Дизайн лендингу: Перше враження"
+      >
+        <div class="inner">
+          <div class="chapter-line">
+            <span>13.01</span><span>HERO & NAVIGATION</span>
+          </div>
+          <div class="spread-title">
+            <h3>Перше враження</h3>
+            <p>
+              Виразна головна ілюстрація, зрозуміла ціннісна пропозиція та
+              помітний заклик до вступу.
+            </p>
+          </div>
+          <div class="annotated-screen">
+            <button
+              type="button"
+              class="visual zoomable a-section-01-hero screen-image"
+              data-zoom="section-01-hero"
+              aria-label="Збільшити: Перше враження"
+              title="Збільшити зображення"
+             data-original="assets/vsl/images/original/section-01-hero.webp"><img class="asset-image" src="assets/vsl/images/section-01-hero-1440w.webp" srcset="assets/vsl/images/section-01-hero-720w.webp 720w, assets/vsl/images/section-01-hero-1440w.webp 1440w, assets/vsl/images/section-01-hero-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет лендингу спільноти Старого Лева — перший екран, CTA та навігація" width="2880" height="1005" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1005"></button><span aria-hidden="true" class="callout" style="left: 2%; top: 22%"
+              >01</span
+            ><span aria-hidden="true" class="callout" style="left: 2%; top: 76%"
+              >02</span
+            ><span aria-hidden="true" class="callout" style="left: 2%; top: 86%"
+              >03</span
+            >
+          </div>
+          <div class="annotations">
+            <div>
+              <b>01</b
+              ><span
+                >Ціннісна пропозиція<br /><small
+                  >Допомагає швидко зрозуміти сутність і цінність
+                  спільноти.</small
+                ></span
+              >
+            </div>
+            <div>
+              <b>02</b
+              ><span
+                >Фірмовий CTA<br /><small
+                  >Привертає увагу та спрямовує до цільової дії.</small
+                ></span
+              >
+            </div>
+            <div>
+              <b>03</b
+              ><span
+                >Мікрокопірайт<br /><small
+                  >Зменшує бар’єр вступу, пояснюючи його безкоштовність і
+                  простоту.</small
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="design-spread mint"
+        aria-label="Дизайн лендингу: Знайти себе серед читачів"
+      >
+        <div class="inner">
+          <div class="chapter-line">
+            <span>13.02</span><span>TARGET AUDIENCE</span>
+          </div>
+          <div class="spread-title">
+            <h3>Знайти себе серед читачів</h3>
+            <p>
+              Чотири ілюстровані сегменти допомагають користувачеві впізнати
+              власні читацькі інтереси.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="visual zoomable a-section-02-audience screen-image"
+            data-zoom="section-02-audience"
+            aria-label="Збільшити: Знайти себе серед читачів"
+            title="Збільшити зображення"
+           data-original="assets/vsl/images/original/section-02-audience.webp"><img class="asset-image" src="assets/vsl/images/section-02-audience-1440w.webp" srcset="assets/vsl/images/section-02-audience-720w.webp 720w, assets/vsl/images/section-02-audience-1440w.webp 1440w, assets/vsl/images/section-02-audience-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет секції «Для кого ця спільнота» — картки читацької аудиторії" width="2880" height="1260" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1260"></button>
+        </div>
+      </section>
+      <section
+        class="design-spread white"
+        aria-label="Дизайн лендингу: Цінність участі"
+      >
+        <div class="inner">
+          <div class="chapter-line">
+            <span>13.03</span><span>COMMUNITY BENEFITS</span>
+          </div>
+          <div class="spread-title">
+            <h3>Цінність участі</h3>
+            <p>
+              Модульна структура переваг полегшує сканування контенту та пояснює
+              можливості спільноти.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="visual zoomable a-section-03-advantages screen-image"
+            data-zoom="section-03-advantages"
+            aria-label="Збільшити: Цінність участі"
+            title="Збільшити зображення"
+           data-original="assets/vsl/images/original/section-03-advantages.webp"><img class="asset-image" src="assets/vsl/images/section-03-advantages-1440w.webp" srcset="assets/vsl/images/section-03-advantages-720w.webp 720w, assets/vsl/images/section-03-advantages-1440w.webp 1440w, assets/vsl/images/section-03-advantages-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет секції переваг участі в читацькій спільноті" width="2880" height="1412" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1412"></button>
+        </div>
+      </section>
+      <section
+        class="design-spread mint"
+        aria-label="Дизайн лендингу: Історії, що зближують"
+      >
+        <div class="inner">
+          <div class="chapter-line">
+            <span>13.04</span><span>COMMUNITY STORIES</span>
+          </div>
+          <div class="spread-title">
+            <h3>Історії, що зближують</h3>
+            <p>
+              Атмосферні фотографії та демонстраційні історії передають характер
+              майбутньої спільноти.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="visual zoomable a-section-04-stories screen-image"
+            data-zoom="section-04-stories"
+            aria-label="Збільшити: Історії, що зближують"
+            title="Збільшити зображення"
+           data-original="assets/vsl/images/original/section-04-stories.webp"><img class="asset-image" src="assets/vsl/images/section-04-stories-1440w.webp" srcset="assets/vsl/images/section-04-stories-720w.webp 720w, assets/vsl/images/section-04-stories-1440w.webp 1440w, assets/vsl/images/section-04-stories-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет секції історій учасників читацької спільноти" width="2880" height="1425" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1425"></button>
+        </div>
+      </section>
+      <section
+        class="design-spread paper"
+        aria-label="Дизайн лендингу: Від читання до спілкування"
+      >
+        <div class="inner">
+          <div class="chapter-line">
+            <span>13.05</span><span>UPCOMING EVENTS</span>
+          </div>
+          <div class="spread-title">
+            <h3>Від читання до спілкування</h3>
+            <p>
+              Картки подій об’єднують фотографії, дати, формати зустрічей та
+              статуси доступу.
+            </p>
+          </div>
+          <div class="annotated-screen">
+            <button
+              type="button"
+              class="visual zoomable a-section-05-events screen-image"
+              data-zoom="section-05-events"
+              aria-label="Збільшити: Від читання до спілкування"
+              title="Збільшити зображення"
+             data-original="assets/vsl/images/original/section-05-events.webp"><img class="asset-image" src="assets/vsl/images/section-05-events-1440w.webp" srcset="assets/vsl/images/section-05-events-720w.webp 720w, assets/vsl/images/section-05-events-1440w.webp 1440w, assets/vsl/images/section-05-events-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет секції книжкових подій, подкастів та онлайн-зустрічей" width="2880" height="1546" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1546"></button><span
+              aria-hidden="true"
+              class="callout"
+              style="left: 4%; top: 25.6%"
+              >01</span
+            ><span
+              aria-hidden="true"
+              class="callout"
+              style="left: 43.5%; top: 50.4%"
+              >02</span
+            ><span
+              aria-hidden="true"
+              class="callout"
+              style="left: 4%; top: 59.2%"
+              >03</span
+            >
+          </div>
+          <div class="annotations">
+            <div>
+              <b>01</b
+              ><span>Статус доступу<br /><small>Бейдж на фото</small></span>
+            </div>
+            <div>
+              <b>02</b
+              ><span
+                >Full-bleed<br /><small
+                  >Фото без внутрішніх відступів</small
+                ></span
+              >
+            </div>
+            <div>
+              <b>03</b><span>Дата й час<br /><small>Єдиний формат</small></span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="design-spread mint"
+        aria-label="Дизайн лендингу: Менше сумнівів — більше дій"
+      >
+        <div class="inner">
+          <div class="chapter-line">
+            <span>13.06</span><span>FAQ & FINAL CTA</span>
+          </div>
+          <div class="spread-title">
+            <h3>Менше сумнівів — більше дій</h3>
+            <p>
+              Акордеон допомагає знайти відповіді, а фінальний CTA завершує шлях
+              до приєднання.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="visual zoomable a-section-06-faq screen-image"
+            data-zoom="section-06-faq"
+            aria-label="Збільшити: Менше сумнівів — більше дій"
+            title="Збільшити зображення"
+           data-original="assets/vsl/images/original/section-06-faq.webp"><img class="asset-image" src="assets/vsl/images/section-06-faq-1440w.webp" srcset="assets/vsl/images/section-06-faq-720w.webp 720w, assets/vsl/images/section-06-faq-1440w.webp 1440w, assets/vsl/images/section-06-faq-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет секції поширених запитань (FAQ) лендингу" width="2880" height="1903" loading="lazy" decoding="async" data-original-width="2880" data-original-height="1903"></button>
+        </div>
+      </section>
+      <section
+        class="design-spread dark"
+        aria-label="Дизайн лендингу: Залишатися на зв’язку"
+      >
+        <div class="inner">
+          <div class="chapter-line"><span>13.07</span><span>FOOTER</span></div>
+          <div class="spread-title">
+            <h3>Залишатися на зв’язку</h3>
+            <p>
+              Контактна інформація, соціальні мережі та юридичні посилання
+              формують завершений інформаційний простір.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="visual zoomable a-section-07-footer screen-image"
+            data-zoom="section-07-footer"
+            aria-label="Збільшити: Залишатися на зв’язку"
+            title="Збільшити зображення"
+           data-original="assets/vsl/images/original/section-07-footer.webp"><img class="asset-image" src="assets/vsl/images/section-07-footer-1440w.webp" srcset="assets/vsl/images/section-07-footer-720w.webp 720w, assets/vsl/images/section-07-footer-1440w.webp 1440w, assets/vsl/images/section-07-footer-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет футера лендингу спільноти Старого Лева" width="2880" height="668" loading="lazy" decoding="async" data-original-width="2880" data-original-height="668"></button>
+        </div>
+      </section>
+      <section class="chapter mint" id="ch14">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 14 / АДАПТИВНІСТЬ ТА ВЗАЄМОДІЯ</span
+              ><span>RESPONSIVE DESIGN</span>
+            </div>
+            <h2>Одна історія. Три формати.</h2>
+            <p class="lead">
+              Інтерфейс зберігає візуальну цілісність та логіку взаємодії
+              незалежно від розміру екрана.
+            </p>
+          </header>
+          <div class="device-demo" id="device-demo">
+            <div class="devices">
+              <div class="device-group desktop">
+                <div class="device">
+                  <div
+                    class="device-scroll"
+                    tabindex="0"
+                    aria-label="Прокрутити макет Desktop"
+                  >
+                    <div
+                      class="visual a-screen-desktop"
+                    ><img class="asset-image" src="assets/vsl/images/screen-desktop-1440w.webp" srcset="assets/vsl/images/screen-desktop-720w.webp 720w, assets/vsl/images/screen-desktop-1440w.webp 1440w, assets/vsl/images/screen-desktop-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Desktop — повний макет" width="2880" height="8997" loading="lazy" decoding="async"></div>
+                  </div>
+                </div>
+                <div class="device-label">
+                  <strong>Desktop</strong><span>1440 × 1024 px</span>
+                </div>
+              </div>
+              <div class="device-group tablet">
+                <div class="device">
+                  <div
+                    class="device-scroll"
+                    tabindex="0"
+                    aria-label="Прокрутити макет Tablet"
+                  >
+                    <div
+                      class="visual a-screen-tablet"
+                    ><img class="asset-image" src="assets/vsl/images/screen-tablet-768w.webp" srcset="assets/vsl/images/screen-tablet-480w.webp 480w, assets/vsl/images/screen-tablet-768w.webp 768w, assets/vsl/images/screen-tablet-1200w.webp 1200w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Tablet — повний макет" width="1536" height="7880" loading="lazy" decoding="async"></div>
+                  </div>
+                </div>
+                <div class="device-label">
+                  <strong>Tablet</strong><span>768 × 1024 px</span>
+                </div>
+              </div>
+              <div class="device-group mobile">
+                <div class="device">
+                  <div
+                    class="device-scroll"
+                    tabindex="0"
+                    aria-label="Прокрутити макет Mobile"
+                  >
+                    <div
+                      class="visual a-screen-mobile"
+                    ><img class="asset-image" src="assets/vsl/images/screen-mobile-360w.webp" srcset="assets/vsl/images/screen-mobile-360w.webp 360w, assets/vsl/images/screen-mobile-720w.webp 720w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Mobile — повний макет" width="720" height="10809" loading="lazy" decoding="async"></div>
+                  </div>
+                </div>
+                <div class="device-label">
+                  <strong>Mobile</strong><span>360 × 800 px</span>
+                </div>
+              </div>
+            </div>
+            <div class="scroll-controls js-only" id="scroll-controls">
+              <button type="button" id="scroll-toggle">Пауза</button
+              ><button type="button" id="scroll-replay">Повторити</button
+              ><button type="button" id="record-toggle">Режим запису</button
+              ><span id="scroll-status" role="status"
+                >Готово до демонстрації</span
+              >
+            </div>
+          </div>
+          <p class="note controls-note">
+            Після появи пристроїв у полі зору макети плавно прокручуються до
+            футера. Можна призупинити, повторити або прокручувати вручну.
+          </p>
+          <h3 class="subhead">Адаптивні сітки</h3>
+          <div class="three grid-demo">
+            <article>
+              <div class="grid-visual" style="--cols: 12; --cards: 4">
+                <div class="grid-lines">
+                  <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                  ><i></i><i></i><i></i>
+                </div>
+                <div class="grid-cards"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <h3>Desktop</h3>
+              <p>1440 px · 12 колонок · 4 картки в ряду</p>
+              <p class="note">Margin 120 px · Gutter 24 px</p>
+            </article>
+            <article>
+              <div class="grid-visual" style="--cols: 6; --cards: 2">
+                <div class="grid-lines">
+                  <i></i><i></i><i></i><i></i><i></i><i></i>
+                </div>
+                <div class="grid-cards"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <h3>Tablet</h3>
+              <p>768 px · 6 колонок · 2 картки в ряду</p>
+              <p class="note">Margin 40 px · Gutter 24 px</p>
+            </article>
+            <article>
+              <div
+                class="grid-visual grid-visual-mobile"
+                style="--cols: 4; --cards: 1"
+              >
+                <div class="grid-lines"><i></i><i></i><i></i><i></i></div>
+                <div class="grid-cards"><i></i><i></i><i></i><i></i></div>
+              </div>
+              <h3>Mobile</h3>
+              <p>360 px · 4 колонки · 1 картка в ряду</p>
+              <p class="note">Margin 16 px · Gutter 16 px</p>
+            </article>
+          </div>
+          <!-- <figure class="">
+            <button
+              type="button"
+              class="visual zoomable a-ui-grid"
+              data-zoom="ui-grid"
+              aria-label="Збільшити: Параметри модульних сіток Figma"
+              title="Збільшити зображення"
+             data-original="assets/vsl/images/original/ui-grid.webp"><img class="asset-image" src="assets/vsl/images/ui-grid-720w.webp" srcset="assets/vsl/images/ui-grid-720w.webp 720w, assets/vsl/images/ui-grid-1400w.webp 1400w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Параметри модульних сіток Figma" width="2000" height="790" loading="lazy" decoding="async" data-original-width="2000" data-original-height="790"></button>
+            <figcaption>
+              <strong>Параметри модульних сіток Figma</strong> · 12 → 6 → 4
+              колонки
+            </figcaption>
+          </figure> -->
+          <p>
+            Адаптація передбачає не механічне масштабування, а перебудову
+            композиції, навігації та розташування компонентів відповідно до
+            формату пристрою.
+          </p>
+          <h3 class="subhead">Адаптивність модальних вікон</h3>
+          <div class="modal-matrix">
+            <article>
+              <h3>Desktop</h3>
+              <figure class="">
+                <button
+                  type="button"
+                  class="visual zoomable a-popup-desktop-form"
+                  data-zoom="popup-desktop-form"
+                  aria-label="Збільшити: Анкета вступу"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/popup-desktop-form.webp"><img class="asset-image" src="assets/vsl/images/popup-desktop-form-720w.webp" srcset="assets/vsl/images/popup-desktop-form-720w.webp 720w, assets/vsl/images/popup-desktop-form-1440w.webp 1440w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет анкети вступу до спільноти — Desktop" width="2880" height="2048" loading="lazy" decoding="async" data-original-width="2880" data-original-height="2048"></button>
+                <figcaption><strong>Анкета вступу</strong></figcaption>
+              </figure>
+              <figure class="">
+                <button
+                  type="button"
+                  class="visual zoomable a-popup-desktop-success"
+                  data-zoom="popup-desktop-success"
+                  aria-label="Збільшити: Підтвердження"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/popup-desktop-success.webp"><img class="asset-image" src="assets/vsl/images/popup-desktop-success-720w.webp" srcset="assets/vsl/images/popup-desktop-success-720w.webp 720w, assets/vsl/images/popup-desktop-success-1440w.webp 1440w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет підтвердження вступу до спільноти — Desktop" width="2880" height="2048" loading="lazy" decoding="async" data-original-width="2880" data-original-height="2048"></button>
+                <figcaption><strong>Підтвердження</strong></figcaption>
+              </figure>
+            </article>
+            <article>
+              <h3>Tablet</h3>
+              <figure class="">
+                <button
+                  type="button"
+                  class="visual zoomable a-popup-tablet-form"
+                  data-zoom="popup-tablet-form"
+                  aria-label="Збільшити: Анкета вступу"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/popup-tablet-form.webp"><img class="asset-image" src="assets/vsl/images/popup-tablet-form-768w.webp" srcset="assets/vsl/images/popup-tablet-form-768w.webp 768w, assets/vsl/images/popup-tablet-form-1200w.webp 1200w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет анкети вступу до спільноти — Tablet" width="1536" height="2048" loading="lazy" decoding="async" data-original-width="1536" data-original-height="2048"></button>
+                <figcaption><strong>Анкета вступу</strong></figcaption>
+              </figure>
+              <figure class="">
+                <button
+                  type="button"
+                  class="visual zoomable a-popup-tablet-success"
+                  data-zoom="popup-tablet-success"
+                  aria-label="Збільшити: Підтвердження"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/popup-tablet-success.webp"><img class="asset-image" src="assets/vsl/images/popup-tablet-success-768w.webp" srcset="assets/vsl/images/popup-tablet-success-768w.webp 768w, assets/vsl/images/popup-tablet-success-1200w.webp 1200w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет підтвердження вступу до спільноти — Tablet" width="1536" height="2048" loading="lazy" decoding="async" data-original-width="1536" data-original-height="2048"></button>
+                <figcaption><strong>Підтвердження</strong></figcaption>
+              </figure>
+            </article>
+            <article>
+              <h3>Mobile</h3>
+              <figure class="">
+                <button
+                  type="button"
+                  class="visual zoomable a-popup-mobile-form"
+                  data-zoom="popup-mobile-form"
+                  aria-label="Збільшити: Анкета вступу"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/popup-mobile-form.webp"><img class="asset-image" src="assets/vsl/images/popup-mobile-form.webp" alt="Макет анкети вступу до спільноти — Mobile" width="720" height="1600" loading="lazy" decoding="async" data-original-width="720" data-original-height="1600"></button>
+                <figcaption><strong>Анкета вступу</strong></figcaption>
+              </figure>
+              <figure class="">
+                <button
+                  type="button"
+                  class="visual zoomable a-popup-mobile-success"
+                  data-zoom="popup-mobile-success"
+                  aria-label="Збільшити: Підтвердження"
+                  title="Збільшити зображення"
+                 data-original="assets/vsl/images/original/popup-mobile-success.webp"><img class="asset-image" src="assets/vsl/images/popup-mobile-success.webp" alt="Макет підтвердження вступу до спільноти — Mobile" width="720" height="1600" loading="lazy" decoding="async" data-original-width="720" data-original-height="1600"></button>
+                <figcaption><strong>Підтвердження</strong></figcaption>
+              </figure>
+            </article>
+          </div>
+          <div id="registration" class="reg-demo">
+            <h3 class="subhead">Інтерактивний сценарій вступу</h3>
+            <p>
+              Спробуйте шлях від CTA першого екрана до підтвердження участі.
+            </p>
+            <div class="reg-steps">
+              <span data-step-marker="0" class="current">01 · Лендинг</span
+              ><span data-step-marker="1">02 · Анкета</span
+              ><span data-step-marker="2">03 · Підтвердження</span>
+            </div>
+            <div id="reg-frame" class="reg-frame" data-step="0">
+              <div class="reg-screen stage0">
+                <div class="hero-viewport">
+                  <div
+                    class="visual a-screen-desktop"
+                  ><img class="asset-image" src="assets/vsl/images/screen-desktop-1440w.webp" srcset="assets/vsl/images/screen-desktop-720w.webp 720w, assets/vsl/images/screen-desktop-1440w.webp 1440w, assets/vsl/images/screen-desktop-2160w.webp 2160w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Лендинг: CTA" width="2880" height="8997" loading="lazy" decoding="async"></div>
+                </div>
+                <button
+                  class="hotspot start-hotspot js-only"
+                  data-next="1"
+                  aria-label="Стати частиною спільноти"
+                ></button
+                ><button
+                  class="hotspot head-hotspot js-only"
+                  data-next="1"
+                  aria-label="Приєднатися"
+                ></button>
+              </div>
+              <div class="reg-screen stage1" hidden>
+                <div
+                  class="visual a-popup-desktop-form"
+                ><img class="asset-image" src="assets/vsl/images/popup-desktop-form-720w.webp" srcset="assets/vsl/images/popup-desktop-form-720w.webp 720w, assets/vsl/images/popup-desktop-form-1440w.webp 1440w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет анкети вступу до спільноти — Desktop" width="2880" height="2048" loading="lazy" decoding="async"></div>
+                <button
+                  class="hotspot form-hotspot js-only"
+                  data-next="2"
+                  aria-label="Імітувати надсилання анкети"
+                ></button
+                ><button
+                  class="hotspot close1 js-only"
+                  data-next="0"
+                  aria-label="Закрити анкету"
+                ></button>
+              </div>
+              <div class="reg-screen stage2" hidden>
+                <div
+                  class="visual a-popup-desktop-success"
+                ><img class="asset-image" src="assets/vsl/images/popup-desktop-success-720w.webp" srcset="assets/vsl/images/popup-desktop-success-720w.webp 720w, assets/vsl/images/popup-desktop-success-1440w.webp 1440w" sizes="auto, (max-width: 620px) calc(100vw - 44px), (max-width: 1440px) 75vw, 1200px" alt="Макет підтвердження вступу до спільноти — Desktop" width="2880" height="2048" loading="lazy" decoding="async"></div>
+                <button
+                  class="hotspot success-hotspot js-only"
+                  data-next="0"
+                  aria-label="Повернутися на головну"
+                ></button
+                ><button
+                  class="hotspot close2 js-only"
+                  data-next="0"
+                  aria-label="Закрити підтвердження"
+                ></button>
+              </div>
+            </div>
+            <div class="reg-controls js-only">
+              <button type="button" id="reg-next">Приєднатися</button
+              ><button type="button" id="reg-reset" hidden>Спочатку</button
+              ><span id="reg-status" role="status" class="sr-only"></span>
+            </div>
+            <p class="note">
+              Демонстрація переходів між оригінальними статичними макетами.
+              Успішне надсилання імітується; поля не активні, жодні дані не
+              збираються та не надсилаються.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="chapter dark" id="ch15">
+        <div class="inner">
+          <header class="chapter-head">
+            <div class="chapter-line">
+              <span>РОЗДІЛ 15 / ПІДСУМКИ ПРОЄКТУ</span
+              ><span>PROJECT OUTCOMES</span>
+            </div>
+            <h2>Від ідеї до цілісного цифрового досвіду.</h2>
+            <p class="lead">
+              Результатом проєкту стала дизайн-концепція адаптивного лендингу,
+              що поєднує впізнавану айдентику видавництва, емоційну комунікацію
+              та зрозумілий шлях користувача.
+            </p>
+          </header>
+          <div class="outcomes">
+            <div>
+              <strong>1</strong>
+              <p>Єдина візуальна система</p>
+            </div>
+            <div>
+              <strong>3</strong>
+              <p>Адаптивні версії</p>
+            </div>
+            <div>
+              <strong>7</strong>
+              <p>Основних секцій</p>
+            </div>
+            <div>
+              <strong>4</strong>
+              <p>Сегменти аудиторії</p>
+            </div>
+            <div>
+              <strong>2</strong>
+              <p>Сценарії вступу</p>
+            </div>
+            <div>
+              <strong>6</strong>
+              <p>Макетів модальних вікон</p>
+            </div>
+          </div>
+          <h3 class="subhead">Що вдалося реалізувати</h3>
+          <ul class="clean">
+            <li>Послідовну інформаційну архітектуру.</li>
+            <li>Візуальну концепцію відповідно до характеру бренду.</li>
+            <li>Єдину систему компонентів інтерфейсу.</li>
+            <li>Адаптацію дизайну для трьох форматів екрана.</li>
+            <li>Зрозумілий сценарій приєднання до спільноти.</li>
+          </ul>
+          <h3 class="subhead">Цільові метрики з брифу</h3>
+          <p>Орієнтири, а не фактично досягнуті результати.</p>
+          <div class="kpis">
+            <div><strong>2–5%</strong><span>CTR основного CTA</span></div>
+            <div><strong>1–3%</strong><span>CTR вторинних CTA</span></div>
+            <div><strong>1,5–3 хв</strong><span>Час на сторінці</span></div>
+            <div><strong>60–70%</strong><span>Скрол до середини</span></div>
+            <div>
+              <strong>30–40%</strong><span>Скрол до нижніх блоків</span>
+            </div>
+            <div>
+              <strong>60%</strong><span>Частка нових відвідувачів</span>
+            </div>
+          </div>
+          <h3 class="subhead">Потенційні метрики ефективності</h3>
+          <div class="ux-table">
+            <div>
+              <strong>CTA Click Rate</strong
+              ><span>Зацікавленість у приєднанні</span>
+            </div>
+            <div>
+              <strong>Form Completion Rate</strong
+              ><span>Зручність заповнення анкети</span>
+            </div>
+            <div>
+              <strong>Conversion Rate</strong
+              ><span>Частка успішних реєстрацій</span>
+            </div>
+            <div>
+              <strong>Scroll Depth</strong
+              ><span>Залученість у контент лендингу</span>
+            </div>
+            <div>
+              <strong>Form Abandonment Rate</strong
+              ><span>Потенційні бар’єри під час вступу</span>
+            </div>
+          </div>
+          <p class="note">
+            Фактичні показники потребують запуску продукту, збору аналітики та
+            тестування з користувачами.
+          </p>
+        </div>
+      </section>
+      <footer class="chapter paper final-page">
+        <div class="inner">
+          <div class="final-art">
+            <div
+              class="visual a-ill-book-bg"
+            ><img class="asset-image" src="assets/vsl/images/ill-book-bg.svg" alt="Книжкова ілюстрація" width="200" height="155" loading="lazy" decoding="async"></div>
+            <div
+              class="visual a-ill-book-01"
+            ><img class="asset-image" src="assets/vsl/images/ill-book-01.svg" alt="Книжкова віньєтка" width="398" height="99" loading="lazy" decoding="async"></div>
+          </div>
+          <h2>Кожна історія починається<br />з першої сторінки.</h2>
+          <p class="thanks">Дякую за перегляд!</p>
+          <div class="final-credit">
+            <strong>Василина Кузьєва</strong>
+            <p>UX/UI Designer · 2026</p>
+            <p>GoIT × Видавництво Старого Лева</p>
+          </div>
+          <p class="credit">
+            Концептуальна пропозиція дизайну для Видавництва Старого Лева.
+            Розроблено в рамках освітнього партнерства GoIT з видавництвом.<br /><i
+              >Design Concept for The Old Lion Publishing House. Developed in
+              educational partnership between GoIT and the publishing house.</i
+            ><br /><br />Навчальний дизайн-проєкт. Фірмова айдентика належить
+            Видавництву Старого Лева. Демонстраційний контент створено для
+            представлення дизайн-концепції.
+          </p>
+        <a class="final-return" href="index.html#projects">Повернутися до проєктів</a>
+        </div>
+      </footer>
+    </main>
+    <dialog id="zoom-dialog" aria-label="Перегляд зображення">
+      <div class="zoom-toolbar">
+        <span id="zoom-label"></span
+        ><button type="button" id="zoom-close" aria-label="Закрити збільшення">
+          ×
+        </button>
+      </div>
+      <div id="zoom-scroll">
+        <div id="zoom-image" class="visual"></div>
+      </div>
+    </dialog>
+
+  </body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vasylyna-kuzieva.netlify.app/sitemap.xml
