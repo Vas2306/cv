@@ -235,6 +235,38 @@
     
 
 
+// (() => {
+//   if (!PRESENTATION_CONFIG.imageZoom) return;
+//   const dialog = document.getElementById("zoom-dialog"),
+//     target = document.getElementById("zoom-image"),
+//     image = document.createElement("img"),
+//     label = document.getElementById("zoom-label"),
+//     scroll = document.getElementById("zoom-scroll");
+//   image.className = "asset-image";
+//   image.id = "zoom-original";
+//   image.decoding = "async";
+//   target.appendChild(image);
+//   document.addEventListener("click", e => {
+//     const button = e.target.closest("[data-zoom]");
+//     if (!button) return;
+//     const preview = button.querySelector("img");
+//     if (!preview || !button.dataset.original) return;
+//     target.className = "visual a-" + button.dataset.zoom;
+//     const ratio = getComputedStyle(button).aspectRatio.split("/").map(Number);
+//     target.style.width = ratio[0] / ratio[1] < 0.6 ? "min(100%, 700px)" : "100%";
+//     label.textContent = button.getAttribute("aria-label").replace("Збільшити: ", "");
+//     image.alt = preview.alt;
+//     image.width = Number(preview.dataset.originalWidth);
+//     image.height = Number(preview.dataset.originalHeight);
+//     image.src = button.dataset.original;
+//     dialog.showModal();
+//     scroll.scrollTop = 0;
+//   });
+//   document.getElementById("zoom-close").onclick = () => dialog.close();
+//   dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
+//   dialog.addEventListener("close", () => { image.removeAttribute("src"); });
+// })();
+
 (() => {
   if (!PRESENTATION_CONFIG.imageZoom) return;
   const dialog = document.getElementById("zoom-dialog"),
@@ -246,28 +278,46 @@
   image.id = "zoom-original";
   image.decoding = "async";
   target.appendChild(image);
+
+  function getBestImageSrc(preview, fallback) {
+    if (preview.srcset) {
+      const candidates = preview.srcset
+        .split(",")
+        .map(item => item.trim().split(/\s+/))
+        .map(([url, descriptor]) => ({
+          url,
+          width: descriptor ? parseInt(descriptor, 10) : 0,
+        }))
+        .filter(item => item.url)
+        .sort((a, b) => b.width - a.width);
+      if (candidates.length > 0) return candidates[0].url;
+    }
+    return preview.getAttribute("src") || fallback;
+  }
+
   document.addEventListener("click", e => {
     const button = e.target.closest("[data-zoom]");
     if (!button) return;
     const preview = button.querySelector("img");
-    if (!preview || !button.dataset.original) return;
+    if (!preview) return;
+    const src = getBestImageSrc(preview, button.dataset.original);
+    if (!src) return;
     target.className = "visual a-" + button.dataset.zoom;
     const ratio = getComputedStyle(button).aspectRatio.split("/").map(Number);
     target.style.width = ratio[0] / ratio[1] < 0.6 ? "min(100%, 700px)" : "100%";
-    label.textContent = button.getAttribute("aria-label").replace("Збільшити: ", "");
+    label.textContent = (button.getAttribute("aria-label") || "").replace("Збільшити: ", "");
     image.alt = preview.alt;
-    image.width = Number(preview.dataset.originalWidth);
-    image.height = Number(preview.dataset.originalHeight);
-    image.src = button.dataset.original;
+    image.width = Number(preview.dataset.originalWidth) || preview.naturalWidth;
+    image.height = Number(preview.dataset.originalHeight) || preview.naturalHeight;
+    image.src = src;
     dialog.showModal();
     scroll.scrollTop = 0;
   });
+
   document.getElementById("zoom-close").onclick = () => dialog.close();
   dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
   dialog.addEventListener("close", () => { image.removeAttribute("src"); });
 })();
-
-
 
       (() => {
         const cfg = PRESENTATION_CONFIG;
